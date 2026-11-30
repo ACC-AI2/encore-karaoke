@@ -1,0 +1,13 @@
+# the public copy)
+docs/
+
+# Generated
+pnpm-lock.yaml
+next-env.d.ts
+.next/
+.next-prod*
+coverage/
+test-results/
+playwright-report/
+blob-report/
+src/lib/youtube/__fixtures__

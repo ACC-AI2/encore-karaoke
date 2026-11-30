@@ -1,0 +1,55 @@
+{
+  "$comment": [
+    "Encore lighting roles. Copy to bridge/lights.json (not in git) and edit; restart encore-bridge to load it.",
+    "Roles: backlight (TV backlight, steady changes between songs only), room (main lights: rise between songs, dim for the song),",
+    "accent (decorative: flash and pulse unless no-flash or steady_only), member (a lamp inside a group or scene listed here:",
+    "never commanded on its own, but its rate limit counts), leave_alone (never commanded, not even through a group).",
+    "Only lights listed here with a backlight, room or accent role, and the scenes they name, can ever be called.",
+    "Groups and scenes: every light they switch must be listed here (as anything but leave_alone), or the bridge refuses them.",
+    "If --list-entities shows that a light is a group (a Hue room lists its lamps), add each lamp as role member.",
+    "A scene that lists no lights (most Hue bridge scenes) is refused: what it switches can't be checked.",
+    "deny: lights the bridge must never command, whatever else this file says (for example a light that shows up in the same",
+    "Home Assistant but isn't part of the party). A denied light can only be leave_alone, and a group or scene that includes one is refused.",
+    "Check entity ids with: pnpm bridge --list-entities. The ids below are examples: replace them with yours.",
+    "max_per_minute: cloud-only lights (many Govee models) allow about 10. Default 10.",
+    "steady_only defaults to true for the backlight and anything allowed 20 a minute or fewer (a flash costs two commands).",
+    "during_song (backlight): restore = hand it back to how it was before the party (e.g. its own video-sync mode), hold, or off.",
+    "scenes: optional, per cue (room_open, singer_up, song_playing, song_ends, countdown, house_lights, idle), a scene.* to turn on instead of colours."
+  ],
+  "lights": [
+    {
+      "entity": "light.tv_backlight",
+      "role": "backlight",
+      "name": "TV backlight (cloud only)",
+      "max_per_minute": 10,
+      "min_interval_seconds": 3,
+      "during_song": "restore"
+    },
+    {
+      "entity": "light.living_room",
+      "role": "room",
+      "name": "Living room (a Hue room: a group takes about 1 command a second)",
+      "max_per_minute": 40,
+      "min_interval_seconds": 1,
+      "steady_only": true
+    },
+    {
+      "entity": "light.tree",
+      "role": "accent",
+      "name": "Christmas tree (seasonal, cloud only)",
+      "max_per_minute": 10
+    },
+    {
+      "entity": "light.garden",
+      "role": "accent",
+      "name": "Garden lights (local network)",
+      "max_per_minute": 60
+    },
+    {
+      "entity": "light.driveway",
+      "role": "leave_alone",
+      "name": "Driveway lights: accent if wanted, max_per_minute 10"
+    }
+  ],
+  "deny": []
+}

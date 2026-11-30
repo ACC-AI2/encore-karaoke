@@ -1,0 +1,6258 @@
+{
+ "status": 200,
+ "body": {
+  "kind": "youtube#videoListResponse",
+  "items": [
+   {
+    "id": "49ivYtchRQQ",
+    "snippet": {
+     "publishedAt": "2026-09-17T05:00:14Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Raim Laode – IQRO (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "2i2zEswOgHk",
+    "snippet": {
+     "publishedAt": "2026-09-02T13:05:19Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Wali – Emang Dasar (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "EHzBzVp7F4Q",
+    "snippet": {
+     "publishedAt": "2026-08-18T10:20:32Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Dewa 19 – Lagu Cinta (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "foL1o4uvsrw",
+    "snippet": {
+     "publishedAt": "2026-07-31T12:50:48Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "The Rock – Aku Cinta Kau Dan Dia (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT5M12S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "vze0X6o-x4w",
+    "snippet": {
+     "publishedAt": "2026-07-06T08:17:58Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Astrid – Terpukau (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_6bHz1PfZac",
+    "snippet": {
+     "publishedAt": "2026-06-24T14:02:28Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Whisnu Santika, Ari Lesmana – Aku Harus Pergi (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M14S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Fn44ws8FHJ8",
+    "snippet": {
+     "publishedAt": "2026-05-06T07:51:11Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Hindia – Everything U Are (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZcqCdgwaDw0",
+    "snippet": {
+     "publishedAt": "2026-04-01T11:15:30Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Sal Priadi – Ada Titik-titik Di Ujung Doa (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT5M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "i36O-D1r9pA",
+    "snippet": {
+     "publishedAt": "2026-03-07T06:00:28Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Ifan Seventeen – Jangan Paksa Rindu (Beda) (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "eOCv9ZO2LBM",
+    "snippet": {
+     "publishedAt": "2026-01-17T05:00:52Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Idgitaf – Sedia Aku Sebelum Hujan (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M8S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ejiry6uhpPk",
+    "snippet": {
+     "publishedAt": "2026-01-12T12:44:11Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Iklim – Suci Dalam Debu (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT5M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VBxlVDTX-LY",
+    "snippet": {
+     "publishedAt": "2025-12-17T08:47:33Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Zivilia – Aishiteru 2 (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_4DAqPrWdFM",
+    "snippet": {
+     "publishedAt": "2025-11-18T11:35:57Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Yovie & Nuno – Janji Suci (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4S_ttKCFIJo",
+    "snippet": {
+     "publishedAt": "2025-11-14T09:54:10Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Koes Plus – Andaikan Kau Datang Kembali (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "e4O9J-B9BOQ",
+    "snippet": {
+     "publishedAt": "2025-10-27T06:43:49Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Shaggydog – Di Sayidan (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "hkso006J_Rw",
+    "snippet": {
+     "publishedAt": "2025-10-17T09:01:11Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Iwan Fals - IBU (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M10S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "otIMQikC0F0",
+    "snippet": {
+     "publishedAt": "2025-10-03T12:06:37Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Toton Caribo – Ngapain Repot (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "OUXPECHNLl8",
+    "snippet": {
+     "publishedAt": "2025-08-29T08:14:06Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Connie Francis – Pretty Little Baby (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT2M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "XT55epLpMRI",
+    "snippet": {
+     "publishedAt": "2025-08-21T10:50:08Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Silet Open Up – Tabola Bale (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "jMbJncZt2ek",
+    "snippet": {
+     "publishedAt": "2025-08-13T11:54:46Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Christina Perri – A Thousand Years (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M54S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JoU5RtViDPE",
+    "snippet": {
+     "publishedAt": "2025-08-06T10:11:22Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Cokelat – Bendera (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT5M13S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "KBDbNWHt9vI",
+    "snippet": {
+     "publishedAt": "2025-07-28T12:47:14Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Shania Twain – You’re Still The One (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "YfTMnhO6KVc",
+    "snippet": {
+     "publishedAt": "2025-07-17T11:15:36Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Juan Reza – Pica Pica (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M45S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "OWhbwYVluvw",
+    "snippet": {
+     "publishedAt": "2025-07-12T06:08:22Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "The Lantis – Bunga Maaf (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Xt5cuU0uCDs",
+    "snippet": {
+     "publishedAt": "2025-07-02T10:25:40Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Naykilla, Tenxi & Jemsii – Kasih Aba-Aba (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M19S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "7NoRcIO0hX0",
+    "snippet": {
+     "publishedAt": "2025-06-26T11:23:02Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Justy Aldrin ft Wizz Baker & Toton Caribo – Hilang (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M37S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "w_XuPOh2W6w",
+    "snippet": {
+     "publishedAt": "2025-06-13T09:22:49Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Raim Laode – Lesung Pipi (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "dRRmOGBOQLo",
+    "snippet": {
+     "publishedAt": "2025-05-27T11:54:23Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Fourtwnty – Mangu (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M38S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TTTQ0aNrG_k",
+    "snippet": {
+     "publishedAt": "2025-05-15T09:52:02Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Batas Senja – Kita Usahakan Lagi (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "2Yilb8pMTpI",
+    "snippet": {
+     "publishedAt": "2025-04-30T09:35:28Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Putri Tanjung ft. Mario G Klau – Dulu Memang Cinta (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "CAZVKwoa1U0",
+    "snippet": {
+     "publishedAt": "2025-04-28T11:06:24Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Sheila On 7 – Bila Kau Tak Disampingku (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "HrNc3yPsZLw",
+    "snippet": {
+     "publishedAt": "2025-04-19T06:58:03Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Faris Adam – Stecu Stecu (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ckDG1JSO-9k",
+    "snippet": {
+     "publishedAt": "2025-04-11T08:39:55Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Putih – Sampai Mati (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "FFG2kZ8Mls4",
+    "snippet": {
+     "publishedAt": "2025-04-08T09:25:30Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Zia & Mikky – Aku Dah Lupa (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M22S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "s_zaK6ejih0",
+    "snippet": {
+     "publishedAt": "2025-03-14T08:34:36Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Wali – Bang Jago (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "UHnKkahitLs",
+    "snippet": {
+     "publishedAt": "2025-02-19T09:32:58Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Wali - Cari Berkah (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5xeCXhCDpug",
+    "snippet": {
+     "publishedAt": "2025-02-05T09:33:27Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Steven & Coconuttreez – Lagu Santai (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M38S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "iFDoe0KQ-b4",
+    "snippet": {
+     "publishedAt": "2025-01-24T12:18:34Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Luvia – Orang Yang Salah (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "DXgKvg7WzMI",
+    "snippet": {
+     "publishedAt": "2025-01-17T13:28:14Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Tenxi, Naykilla & Jemsii – Garam & Madu (Sakit Dadaku) (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ihYlY1LIDoQ",
+    "snippet": {
+     "publishedAt": "2025-01-16T06:32:18Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "ROSE – Number One Girl (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "2z3ZMXY3OX8",
+    "snippet": {
+     "publishedAt": "2025-01-10T09:59:47Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Radja – Benci Bilang Cinta (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "zv6yJId366U",
+    "snippet": {
+     "publishedAt": "2025-01-08T10:06:09Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Radja – Tulus (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "87XGSf0MCxA",
+    "snippet": {
+     "publishedAt": "2025-01-03T06:54:40Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Broery Marantika – Pamit (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M24S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yTGRAwHVQvk",
+    "snippet": {
+     "publishedAt": "2024-12-31T04:16:36Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Bondan Prakoso, Fade2Black – Ya Sudahlah (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M29S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-Ni9jyfrbQ0",
+    "snippet": {
+     "publishedAt": "2024-12-27T09:05:32Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Tulus – Hati-Hati di Jalan (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5RQHfhAEgRk",
+    "snippet": {
+     "publishedAt": "2024-12-25T07:14:07Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "J-Rock – Fallin’ In Love (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M29S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "i4DBnFLIXCk",
+    "snippet": {
+     "publishedAt": "2024-12-22T10:04:19Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Kangen Band – Cinta Sampai Mati (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "uu4OLms-LPY",
+    "snippet": {
+     "publishedAt": "2024-12-21T07:50:49Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Dadali – Disaat Aku Pergi (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT3M47S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "rO710s7KE60",
+    "snippet": {
+     "publishedAt": "2024-12-20T06:53:04Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Nyoman Paul – Tunggu Apalagi (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6KvBrpEnrZU",
+    "snippet": {
+     "publishedAt": "2024-12-18T10:34:13Z",
+     "channelId": "UCsQEBUYZjxSFNqC7bc-VqBg",
+     "title": "Kangen Band – Kehilanganmu Berat Bagiku (Karaoke Version)",
+     "channelTitle": "Capleo Music"
+    },
+    "contentDetails": {
+     "duration": "PT4M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "SV5Zs0XTWnc",
+    "snippet": {
+     "publishedAt": "2026-11-28T07:00:09Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "TRIAD ft. Ifan Seventeen - Selir Hati (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "eo6v-Bt1dNY",
+    "snippet": {
+     "publishedAt": "2026-11-21T07:00:25Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Repvblik - Sandiwara Cinta (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M10S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JcIuWeIFoUI",
+    "snippet": {
+     "publishedAt": "2026-11-14T07:00:22Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Ungu - Cinta Gila  (Karaoke) Ost. Sang Pemimpi",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "LMWEsTKZL64",
+    "snippet": {
+     "publishedAt": "2026-11-07T07:00:01Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Rumor - Butiran Debu (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "y3vvFDXFzeI",
+    "snippet": {
+     "publishedAt": "2026-11-04T07:30:10Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Lobow - Kau Cantik Hari Ini (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M41S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "vVV5hv0mm9I",
+    "snippet": {
+     "publishedAt": "2026-10-28T07:00:22Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Tipe X - Kamu Ngga Sendirian (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M43S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "uouZG7nHZZE",
+    "snippet": {
+     "publishedAt": "2026-10-21T07:00:31Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Bunga - Kasih Jangan Kau Pergi (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "cuuCFKuagYc",
+    "snippet": {
+     "publishedAt": "2026-10-14T07:00:24Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Angkasa Band - Jangan Pernah Selingkuh (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "NwogrLI7tBg",
+    "snippet": {
+     "publishedAt": "2026-10-07T07:00:35Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "J-Rocks ft.  Prisa - Kau Curi Lagi (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "h-hbr8Mj5x0",
+    "snippet": {
+     "publishedAt": "2026-10-02T07:30:06Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "The Titans - Tanpamu (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M14S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "IhGbxkckN7w",
+    "snippet": {
+     "publishedAt": "2026-09-23T07:00:27Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Peterpan - Di Balik Awan (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "efl03nvfS3w",
+    "snippet": {
+     "publishedAt": "2026-09-18T07:00:29Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Peterpan - Tak Bisakah (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "eSC-zYWkjO0",
+    "snippet": {
+     "publishedAt": "2026-09-11T07:00:18Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Noah - Separuh Aku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "zkMvZxbFOMI",
+    "snippet": {
+     "publishedAt": "2026-09-07T07:00:12Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "J-Rocks - Ceria (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "aCjMlAlt9rE",
+    "snippet": {
+     "publishedAt": "2026-09-02T07:00:26Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "J-Rocks - Lepaskan Diriku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "9ytMa-Mfcyk",
+    "snippet": {
+     "publishedAt": "2026-08-28T07:00:26Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "J-Rocks - Meraih Mimpi (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "WBoAOvmZNYk",
+    "snippet": {
+     "publishedAt": "2026-08-21T07:00:27Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "J-Rocks - Fallin' In Love (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "OuK9dh2aOPg",
+    "snippet": {
+     "publishedAt": "2026-08-19T07:00:13Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "The Titans - Bila (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "QSIb5mJTcpc",
+    "snippet": {
+     "publishedAt": "2026-08-17T07:00:16Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "The Titans - Seandainya (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "35MzeAj54Rk",
+    "snippet": {
+     "publishedAt": "2026-08-12T07:00:04Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "The Changcuters - I Love U Bibeh (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M19S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "V0onUaBQPVY",
+    "snippet": {
+     "publishedAt": "2026-08-07T07:00:07Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "J-Rocks - Cobalah Kau Mengerti (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "P7khZY6Ie3k",
+    "snippet": {
+     "publishedAt": "2026-07-31T07:00:31Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Iwan Fals - Kereta Tiba Pukul Berapa (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "v3Ed3ojpNAg",
+    "snippet": {
+     "publishedAt": "2026-07-27T07:00:10Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Nidji - Biarlah (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "FhDO5Ys5N_A",
+    "snippet": {
+     "publishedAt": "2026-07-24T07:00:34Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Nidji - Rahasia Hati (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "iP3Nd__w0HE",
+    "snippet": {
+     "publishedAt": "2026-07-21T07:00:14Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Nidji - Laskar Pelangi (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "isYG9rdhqGg",
+    "snippet": {
+     "publishedAt": "2026-07-19T07:00:04Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Jangan Letih (A.N.G) Karaoke",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M32S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ex2s4isvI_k",
+    "snippet": {
+     "publishedAt": "2026-07-18T07:00:30Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Ketika Semuanya Harus Berakhir (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "KQa1DJLc2qk",
+    "snippet": {
+     "publishedAt": "2026-07-17T07:00:14Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Di Satu Bintang Aku Menunggu (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "k1DRY23G3Y0",
+    "snippet": {
+     "publishedAt": "2026-07-16T07:00:23Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Kaulah Hidup Dan Matiku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M58S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "L7uYWDyZLiU",
+    "snippet": {
+     "publishedAt": "2026-07-14T07:00:22Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Bila nanti Kau Milikku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TyT5aYFfZyQ",
+    "snippet": {
+     "publishedAt": "2026-07-12T07:00:24Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Ungu - Untukmu Selamanya (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT5M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Qnuv2YTDQKY",
+    "snippet": {
+     "publishedAt": "2026-07-11T07:00:09Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Ungu - Kuingin Selamanya (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT5M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ysNUZEWtXo0",
+    "snippet": {
+     "publishedAt": "2026-07-10T07:00:10Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Ungu - Hampa Hatiku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "3xW3SxNaRkU",
+    "snippet": {
+     "publishedAt": "2026-07-08T07:00:28Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Sheila On 7 - Hari Bersamanya (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "B-xJmBRcd84",
+    "snippet": {
+     "publishedAt": "2026-07-04T07:00:23Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Once - Aku Mau (Kucinta Kau Apa Adanya) KARAOKE",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "XYfjyWs6g_4",
+    "snippet": {
+     "publishedAt": "2026-07-01T07:00:09Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Once - Dealova (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RNm22bpFp74",
+    "snippet": {
+     "publishedAt": "2026-06-27T07:00:01Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Judika - Mama Papa Larang (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "g6C8GCXIJZc",
+    "snippet": {
+     "publishedAt": "2026-06-24T07:00:38Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Seventeen - Hal Terindah (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yPXzPyw5Jn8",
+    "snippet": {
+     "publishedAt": "2026-06-20T07:36:16Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Kenanglah Aku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "SyKaw8yaJJ8",
+    "snippet": {
+     "publishedAt": "2026-06-19T07:05:31Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Naff - Tak Seindah Cinta Yang Semestinya (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "WP9nz0HsHqw",
+    "snippet": {
+     "publishedAt": "2026-06-17T07:00:39Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Ungu - Di Sini Untukmu (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT5M8S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "BfDujFq0l7Q",
+    "snippet": {
+     "publishedAt": "2026-06-12T12:00:28Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Seventeen - Ayah (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M40S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "c0qOIcWaYnE",
+    "snippet": {
+     "publishedAt": "2026-06-12T07:00:02Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Seventeen - Jangan Dulu Pergi (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-X-xePAzUpU",
+    "snippet": {
+     "publishedAt": "2026-06-09T07:00:36Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Ari Lasso - Rahasia Perempuan (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "wPoR8mj6QpU",
+    "snippet": {
+     "publishedAt": "2026-06-07T07:00:30Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Yovie & Nuno - Dia Milikku (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M33S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-TRpBZejQg8",
+    "snippet": {
+     "publishedAt": "2026-06-05T07:00:24Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Yovie & Nuno - Manusia Biasa (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT3M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VBOhuLdXcDA",
+    "snippet": {
+     "publishedAt": "2026-06-03T07:00:05Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Yovie & Nuno - Menjaga Hati (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TaughsloWNg",
+    "snippet": {
+     "publishedAt": "2026-06-02T07:00:00Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Chrisye - Anak Sekolah (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_9UGHVpvpMs",
+    "snippet": {
+     "publishedAt": "2026-06-01T07:00:07Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Gigi - Kembalilah Kasih (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "vLzvK7MNLM8",
+    "snippet": {
+     "publishedAt": "2026-06-01T04:06:07Z",
+     "channelId": "UCnZRbeKxkL6A8RLT_1wB4Eg",
+     "title": "Putih - Sampai Mati (Karaoke)",
+     "channelTitle": "Tangga Music Studio"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "kju0iMS1h10",
+    "snippet": {
+     "publishedAt": "2026-11-15T13:10:51Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Gloria Jessica, Ade Govinda - Terbelah Jadi Dua | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M12S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Lj7I5wj6ARs",
+    "snippet": {
+     "publishedAt": "2026-11-14T13:00:31Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Peterpan - Kukatakan Dengan Indah | KARAOKE Nada Wanita",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT5M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "tYUYHrPJdO4",
+    "snippet": {
+     "publishedAt": "2026-11-13T13:00:14Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "NPD - Sempurnanya Aku | KARAOKE VERSION nada wanita",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M57S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RlCTKigyndc",
+    "snippet": {
+     "publishedAt": "2026-11-12T13:00:20Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Peterpan - Kukatakan Dengan Indah | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT5M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VBHXofTsUYY",
+    "snippet": {
+     "publishedAt": "2026-11-07T13:00:20Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Raim Laode - Iqro' | KARAOKE FEMALE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-Dn4ipSM3rc",
+    "snippet": {
+     "publishedAt": "2026-11-06T13:00:38Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "eńau ft Ari Lesmana - Sesi Potret | KARAOKE FEMALE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "0bdR8LcO5K0",
+    "snippet": {
+     "publishedAt": "2026-10-28T13:20:31Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Ungu - Dilema Cinta | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M40S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "fcdyV0hy9xs",
+    "snippet": {
+     "publishedAt": "2026-10-25T13:00:39Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "ST12 - Saat Kau Jauh | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "S1KV-K_-y2s",
+    "snippet": {
+     "publishedAt": "2026-10-17T13:00:15Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Noah - Menunggumu | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M45S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "18Nd1g412J8",
+    "snippet": {
+     "publishedAt": "2026-10-14T13:00:04Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Ungu feat. Chrisye - Cinta Yang Lain | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "7szkulAUfMY",
+    "snippet": {
+     "publishedAt": "2026-10-10T13:00:23Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Dhyo Haw - Ada Aku Disini | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "GDLDoAu-76w",
+    "snippet": {
+     "publishedAt": "2026-10-07T13:00:25Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Kerispatih - Mengenangmu | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "d4Nhvme5jqY",
+    "snippet": {
+     "publishedAt": "2026-10-03T13:00:07Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Virgoun - Surat Cinta Untuk Starla | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "q8POrDHWlSo",
+    "snippet": {
+     "publishedAt": "2026-09-26T13:46:30Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Raim Laode - Komang | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "iWYRKq7782k",
+    "snippet": {
+     "publishedAt": "2026-09-17T13:00:14Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Pilot - Sepanjang Hidupku | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M37S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "wyKY3Syoqn4",
+    "snippet": {
+     "publishedAt": "2026-09-01T13:00:09Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Ghea Indrawari - 1000X | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Oxq9OevHolM",
+    "snippet": {
+     "publishedAt": "2026-08-21T13:00:07Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Raim Laode - Dunia Yang Nanti | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "taCae5uHKpw",
+    "snippet": {
+     "publishedAt": "2026-08-13T13:00:22Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Tulus - Teh Hijau | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ymgNPtb3OEQ",
+    "snippet": {
+     "publishedAt": "2026-08-08T13:21:12Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Judika - Jikalau Kau Cinta | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-rZEnX8KK3o",
+    "snippet": {
+     "publishedAt": "2026-07-29T13:00:04Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Astrid - Terpukau | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "HTXQlijLapM",
+    "snippet": {
+     "publishedAt": "2026-07-24T13:00:02Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Raim Laode - Iqro' | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4aa0uMKmIXk",
+    "snippet": {
+     "publishedAt": "2026-07-21T13:00:22Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Yovie & Nuno - Janji Suci | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "2fp2ruVaILQ",
+    "snippet": {
+     "publishedAt": "2026-07-18T13:00:39Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "eńau ft Ari Lesmana - Sesi Potret | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "DZ6rhfND2No",
+    "snippet": {
+     "publishedAt": "2026-07-17T13:00:25Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Netral - Sorry | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M58S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "2ukjwDNkXJU",
+    "snippet": {
+     "publishedAt": "2026-07-16T12:30:34Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Geisha - Cinta Dan Benci | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M14S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5kSjXbNlp84",
+    "snippet": {
+     "publishedAt": "2026-07-15T12:15:37Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Gigi - 11 Januari | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "xvc8SXyO68A",
+    "snippet": {
+     "publishedAt": "2026-07-14T02:00:00Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Garasi - Hilang | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "pfmTSl_Rfe0",
+    "snippet": {
+     "publishedAt": "2026-07-10T12:30:40Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Andra and The Backbone - Sempurna | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "1p-6XToXAjQ",
+    "snippet": {
+     "publishedAt": "2026-07-08T02:00:06Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Netral - Cinta Gila | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VCWDapcsQN4",
+    "snippet": {
+     "publishedAt": "2026-07-04T02:00:36Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Pee Wee Gaskins - Sebuah Rahasia | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M43S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4DtOKcsiGt0",
+    "snippet": {
+     "publishedAt": "2026-07-01T02:00:17Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Kerispatih - Tak Lekang Oleh Waktu | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M28S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JHnznlRy7SU",
+    "snippet": {
+     "publishedAt": "2026-06-27T02:00:14Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Kerispatih - Bila Rasaku Ini Rasamu | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M51S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6J0K3HXpkfE",
+    "snippet": {
+     "publishedAt": "2026-06-25T02:00:11Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Kerispatih - Aku Harus Jujur | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "KnksJ6joESU",
+    "snippet": {
+     "publishedAt": "2026-06-23T02:00:35Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Lyla - Magic | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M7S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "av6Kxm82k48",
+    "snippet": {
+     "publishedAt": "2026-06-20T02:00:15Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Mulan Jameela - Wonder Woman | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M54S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZH2gtDhWP1s",
+    "snippet": {
+     "publishedAt": "2026-06-17T02:00:17Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Yangseku - Pujaan Hati | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "kowkLLRqvKw",
+    "snippet": {
+     "publishedAt": "2026-06-13T02:00:21Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Ifan Seventeen - Jangan Paksa Rindu (Beda) | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Ma3FYmVIDEA",
+    "snippet": {
+     "publishedAt": "2026-06-11T02:00:10Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Gigi - My Facebook | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M32S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "zfeOkTkCFuE",
+    "snippet": {
+     "publishedAt": "2026-06-09T02:00:18Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Gigi - Nakal | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M28S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "qxQlLEHSK8g",
+    "snippet": {
+     "publishedAt": "2026-06-06T12:00:38Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Gigi - Kepastian Yang Kutunggu | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "jDhrO-sIR1Y",
+    "snippet": {
+     "publishedAt": "2026-06-05T12:15:03Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Keisya Levronka - Tak Pantas Terluka (lagi) | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M24S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "8nmfJNa72Cg",
+    "snippet": {
+     "publishedAt": "2026-05-29T02:00:15Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Maki Otsuki - Memories | KARAOKE VERSION One Piece Ending Song",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M14S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "uWNwjO1qkd4",
+    "snippet": {
+     "publishedAt": "2026-05-27T02:00:17Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Keisya Levronka - Pelarian | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT2M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "PxP4rRbQBqw",
+    "snippet": {
+     "publishedAt": "2026-05-24T12:15:29Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Vierratale - Jadi Yang Kuinginkan | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "1kK2_4YNlZc",
+    "snippet": {
+     "publishedAt": "2026-05-17T02:00:00Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Vierratale - Kesepian | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "8qZkhm0PTU8",
+    "snippet": {
+     "publishedAt": "2026-05-12T02:00:13Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Cokelat - Segitiga | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M54S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JaU_d1xgt78",
+    "snippet": {
+     "publishedAt": "2026-05-08T12:30:26Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Tipe-X - Mawar Hitam | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "dfZ0wR2vAOA",
+    "snippet": {
+     "publishedAt": "2026-05-06T02:00:35Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Sal Priadi - Ada Titik-Titik Di Ujung Doa | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT5M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "dDb5oGJ_Aso",
+    "snippet": {
+     "publishedAt": "2026-05-05T02:00:39Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Rossa - Pudar | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT3M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "O5heTTMuV8Q",
+    "snippet": {
+     "publishedAt": "2026-05-01T02:00:18Z",
+     "channelId": "UCQ6Pl5cI_eRNQEICp3aeYqw",
+     "title": "Killing Me Inside - Biarlah | KARAOKE VERSION",
+     "channelTitle": "Dunia Bernyanyi"
+    },
+    "contentDetails": {
+     "duration": "PT4M13S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5z6TrddvxrY",
+    "snippet": {
+     "publishedAt": "2026-11-24T09:49:30Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Krisdayanti - Pilihlah aku | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "xiMb7RI9xVU",
+    "snippet": {
+     "publishedAt": "2026-11-19T09:54:23Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Firman - Kehilangan | Nada wanita Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M34S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "xTP5UOlH_Eg",
+    "snippet": {
+     "publishedAt": "2026-11-16T08:31:45Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Krisdayanti - Aku wanita biasa | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M38S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ABepymUb_60",
+    "snippet": {
+     "publishedAt": "2026-11-13T09:21:55Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "BCL - Kecewa | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Y4fhe2x5-kk",
+    "snippet": {
+     "publishedAt": "2026-11-09T06:32:16Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Agnez mo - Matahariku | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M28S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4emNmILoLFY",
+    "snippet": {
+     "publishedAt": "2026-11-04T06:42:10Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Titi DJ - Bahasa Kalbu  | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yuEWFXx2pI8",
+    "snippet": {
+     "publishedAt": "2026-10-27T10:28:21Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Acha septriasa - Sampai Menutup Mata  | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "v9CvQVHMfog",
+    "snippet": {
+     "publishedAt": "2026-10-23T09:21:49Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Utopia - Hujan | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M51S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Ugnl_zOkc6M",
+    "snippet": {
+     "publishedAt": "2026-10-19T09:09:25Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Astrid - Tentang rasa | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M8S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4OXKBu9EEFE",
+    "snippet": {
+     "publishedAt": "2026-10-15T09:55:07Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Krisdayanti - Yang kumau | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "U27EW9dENX4",
+    "snippet": {
+     "publishedAt": "2026-10-12T05:00:24Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Melly | Potert - Gantung | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "F8-BP4S3h9w",
+    "snippet": {
+     "publishedAt": "2026-10-07T09:49:54Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Raisa - Apalah arti menunggu | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "pH86s59CxIU",
+    "snippet": {
+     "publishedAt": "2026-09-23T09:43:30Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Rossa - Ku menangis | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M1S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "KCqF8MOKr6E",
+    "snippet": {
+     "publishedAt": "2026-09-18T09:25:53Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Melly goeslaw - Bunda | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Nw-Rxh3EHuI",
+    "snippet": {
+     "publishedAt": "2026-09-14T05:29:03Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Vina Panduwinata - Cinta | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "wMQzA93LnEE",
+    "snippet": {
+     "publishedAt": "2026-09-07T05:53:51Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Alda risma - Aku tak biasa | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "78pflZa0et8",
+    "snippet": {
+     "publishedAt": "2026-09-05T06:31:26Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Krisdayanti - Cobalah untuk setia | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "BZ7hrk4xIjs",
+    "snippet": {
+     "publishedAt": "2026-09-02T06:57:27Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Vina panduwinata - Aku makin cinta | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "MqskOBmOWLM",
+    "snippet": {
+     "publishedAt": "2026-08-29T04:31:25Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Yuni Shara - Hilang permataku | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "GlL7fzJ7FcY",
+    "snippet": {
+     "publishedAt": "2026-08-19T02:58:42Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Krisdayanti - Menghitung hari | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6FSvdpwi0pQ",
+    "snippet": {
+     "publishedAt": "2026-08-07T08:00:20Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Titi Dj - Sang dewi | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M6S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "o5noNVF9CmM",
+    "snippet": {
+     "publishedAt": "2026-08-04T06:35:26Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Once mikel - Symphoni yang indah | Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "fsDRWC-AY7M",
+    "snippet": {
+     "publishedAt": "2026-08-01T05:45:54Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Obbie messakh - Kisah kasih disekolah | Nada wanita Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M7S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "eyKwu8bytT8",
+    "snippet": {
+     "publishedAt": "2026-07-28T06:41:56Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Betharia sonatha - Hati yang luka | Low key - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZZrSwU63la8",
+    "snippet": {
+     "publishedAt": "2026-07-24T13:39:20Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Pinkan Mambo - Kekasih yang tak dianggap | Low key - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M37S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZfrAxC11VTI",
+    "snippet": {
+     "publishedAt": "2026-07-22T03:18:18Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Yana julio - Selamanya cinta | Nada wanita - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZDHtCCycnYc",
+    "snippet": {
+     "publishedAt": "2026-07-20T03:55:56Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "T2 - Lelaki cadangan | Low key - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M54S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "1GsflxiFBPg",
+    "snippet": {
+     "publishedAt": "2026-07-17T12:31:23Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "SHE - Apalah arti cinta | Low key - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M17S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-Oaox7Sxi0k",
+    "snippet": {
+     "publishedAt": "2026-07-15T09:39:14Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Krisdayanti - I'm Sorry goodbye | Low key - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M27S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "uvuR6wGcnvU",
+    "snippet": {
+     "publishedAt": "2026-07-11T05:05:38Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Vagetoz - Saat kau pergi | Nada wanita - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "T6GpaUJGqgg",
+    "snippet": {
+     "publishedAt": "2026-07-09T11:30:29Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Vagetoz - Saat kau pergi - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "qMpkE3fc1fw",
+    "snippet": {
+     "publishedAt": "2026-07-07T06:01:36Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Zigas - Sahabat jadi cinta | nada wanita - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4TLNOZCB-YE",
+    "snippet": {
+     "publishedAt": "2026-07-03T11:24:30Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Zigas - Sahabat jadi cinta - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6awRBDYZnO8",
+    "snippet": {
+     "publishedAt": "2026-06-30T06:28:00Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Tompi - Sedari dulu - Nada wanita Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Opl1rbBKjN0",
+    "snippet": {
+     "publishedAt": "2026-06-27T10:20:15Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Dewi yull - Kau bukan dirimu - Low key Karaoke",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Iy-L43MSb1A",
+    "snippet": {
+     "publishedAt": "2026-06-25T11:35:10Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Wali band - Tomat (tobat maksiat) - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M30S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "nAMx2iPwG-8",
+    "snippet": {
+     "publishedAt": "2026-06-23T05:40:34Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Kotak - Terbang - Low key Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "mUIaoxXQl7w",
+    "snippet": {
+     "publishedAt": "2026-06-20T09:12:10Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Bebi romeo - Bunga terakhir - Nada wanita Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Oomi00u6ug0",
+    "snippet": {
+     "publishedAt": "2026-06-18T06:05:18Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Marcell - Takkan terganti - Nada wanita Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "WnvVOQNIBN4",
+    "snippet": {
+     "publishedAt": "2026-06-15T11:17:05Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Dewa 19 - Restoe bumi - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Ow1Sl6LKeXs",
+    "snippet": {
+     "publishedAt": "2026-06-13T07:05:20Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Dian Piesesha - Engkau segalanya bagiku (low key) - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "IHyz9_Rsfbs",
+    "snippet": {
+     "publishedAt": "2026-06-12T08:41:42Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Armada - Mau dibawa kemana (nada wanita) - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "aETBjR2DvNI",
+    "snippet": {
+     "publishedAt": "2026-06-10T09:44:57Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Armada - hargai aku (nada wanita) - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "68xBadE0aeQ",
+    "snippet": {
+     "publishedAt": "2026-06-07T02:00:27Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Dian PP - Masih ada (nada wanita) - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "kePklWLMFXA",
+    "snippet": {
+     "publishedAt": "2026-06-05T10:13:02Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Dian pramana poetra - Masih ada - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "9pQAe0vsAD0",
+    "snippet": {
+     "publishedAt": "2026-06-03T13:00:14Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Broery marantika - Mungkinkah (angin lalu) nada wanita - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "nvl1pz8fKI4",
+    "snippet": {
+     "publishedAt": "2026-06-02T11:44:08Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Broery marantika - Mungkinkah (angin lalu) - Karaoke version",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M48S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "DbGUKRWAr88",
+    "snippet": {
+     "publishedAt": "2026-06-01T05:34:17Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Rani - Setangkai anggrek bulan (low key) - Karaoke no vocal",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "G1FfHptAamI",
+    "snippet": {
+     "publishedAt": "2026-05-30T07:47:05Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Rani - Setangkai anggrek bulan - Karaoke no vocal",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZT3e8tHKsfw",
+    "snippet": {
+     "publishedAt": "2026-05-29T03:00:11Z",
+     "channelId": "UCJqzHqZD2nqPF6eGFePO2KA",
+     "title": "Vidi aldiano - Status palsu (nada wanita) - Karaoke no vocal",
+     "channelTitle": "Kastil Music",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M13S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "tXoPH5nhfcM",
+    "snippet": {
+     "publishedAt": "2026-11-10T03:15:08Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Patah Arang Karaoke Keyboard Nada Pria | LEO WALDY",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M24S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "njvwOlbb_f4",
+    "snippet": {
+     "publishedAt": "2026-10-25T03:56:01Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Pertengkaran - Karaoke Nada Wanita ( YUNITA ABABIEL )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "CAOxfzDdyvA",
+    "snippet": {
+     "publishedAt": "2026-09-19T04:19:49Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Jangan Rayu Rayu - Karaoke Nada Wanita ( RITA SUGIARTO )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "L0vwLsv5krk",
+    "snippet": {
+     "publishedAt": "2026-08-29T07:05:08Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Cinta Bukan Sayur Asem - Karaoke Nada Wanita ( INE SINTHYA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M5S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "w-Lt2AiL4XY",
+    "snippet": {
+     "publishedAt": "2026-08-10T06:12:45Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Apa Kabar - Karaoke Duet ( Rhoma Irama )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Us0REnXe9uo",
+    "snippet": {
+     "publishedAt": "2026-07-15T02:15:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Bukan Yang Pertama - Karaoke Dangdut (Nada Pria) | Musik Keyboard Karaoke",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M40S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "uezxtxWekOQ",
+    "snippet": {
+     "publishedAt": "2026-05-30T01:00:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Bunga Dahlia - Karaoke Dangdut (Nada Wanita) | Musik Keyboard Karaoke",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "lq3QeGCG0-I",
+    "snippet": {
+     "publishedAt": "2026-05-16T16:21:58Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Benalu Cinta - Karaoke Dangdut Nada Pria ( MANSYUR S )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M13S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TrdrJ8h9css",
+    "snippet": {
+     "publishedAt": "2026-04-11T07:00:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Asmara - Karaoke Nada Pria ( EVIE TAMALA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "XBlm_srizV0",
+    "snippet": {
+     "publishedAt": "2026-03-07T02:00:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Kacang Lupa Kulitnya - Karaoke Nada Wanita ( INE SHINTYA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "oi3U8Bjcqm8",
+    "snippet": {
+     "publishedAt": "2026-02-17T07:52:26Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Melodi Cinta - Karaoke Nada Wanita ( RHOMA IRAMA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M7S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "EYlaGbtcVVg",
+    "snippet": {
+     "publishedAt": "2026-02-13T01:00:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Kunang Kunang - Karaoke Nada Wanita ( RITA SUGIARTO )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-mXk6FVNduo",
+    "snippet": {
+     "publishedAt": "2026-02-08T19:43:00Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Ku Tak Mengukur Dalam - Karaoke Nada Wanita ( ERIE SUZAN )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M12S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yTb_4XY8Nm4",
+    "snippet": {
+     "publishedAt": "2026-02-05T08:05:10Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Tanda Cinta Karaoke Nada Pria ( MEGGY Z )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M24S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VCj-r2f5BjI",
+    "snippet": {
+     "publishedAt": "2026-01-08T06:45:57Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Ilalang - Karaoke Nada Wanita ( Machicha Mochtar )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ajGTTbtSh_c",
+    "snippet": {
+     "publishedAt": "2025-12-31T08:28:52Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Bulan Di Ranting Cemara - Karaoke Nada Wanita ( ELVY SUKAESIH )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "LeAeGtWVImU",
+    "snippet": {
+     "publishedAt": "2025-11-06T11:00:47Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Peristiwa Silam - Karaoke Nada Pria ( IDA LAILA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TXQTxLGZ_jE",
+    "snippet": {
+     "publishedAt": "2025-10-08T09:56:31Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Kupu Kupu - Karaoke Nada Pria ( RITA SUGIARTO )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M14S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "9Y9mItQSxDc",
+    "snippet": {
+     "publishedAt": "2025-08-22T06:01:58Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Dusta - Karaoke Nada Pria ( ELVY SUKAESIH )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M34S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-I9B-m_v-Ws",
+    "snippet": {
+     "publishedAt": "2025-08-11T01:30:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Kang Mas - Karaoke Nada Wanita ( DOYOK & EVIE TAMALA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M51S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "e0dPhgPX6zo",
+    "snippet": {
+     "publishedAt": "2025-07-26T07:12:55Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Bintang Pentas - Karaoke Nada Wanita ( DEWI PERSSIK )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M43S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "OUIOvfhp4QM",
+    "snippet": {
+     "publishedAt": "2025-06-30T07:50:33Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Beda Arah - Karaoke Nada Pria ( GITA KDI )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M6S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-uRmKHJA5YQ",
+    "snippet": {
+     "publishedAt": "2025-06-16T16:14:07Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Tirai Cinta - Karaoke Nada Wanita ( MIRNAWATI )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "IuaxE-B8YQE",
+    "snippet": {
+     "publishedAt": "2025-06-10T01:00:16Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Puaskan - Karaoke Nada Pria ( WAWA MARISA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M57S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "fSXd2SNSy54",
+    "snippet": {
+     "publishedAt": "2025-05-21T15:24:14Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Dendam Kebencian - Nada Wanita ( ELVY SUKAESIH )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5JCm39aBbw0",
+    "snippet": {
+     "publishedAt": "2025-05-01T09:01:38Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Karindangan - Karaoke Nada Pria ( NANANG IRWAN )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-_ajKIpwdKg",
+    "snippet": {
+     "publishedAt": "2025-04-24T11:17:31Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Resesi Dunia - Karaoke Nada Wanita ( MARA KARMA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT8M47S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "7aSbV7wRELI",
+    "snippet": {
+     "publishedAt": "2025-04-13T09:14:14Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Bagai Ranting Yang Kering - Karaoke Nada Wanita ( IIS DAHLIA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M29S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TvOWOJ79MTY",
+    "snippet": {
+     "publishedAt": "2025-03-10T08:41:46Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Sumbangan - Karaoke Nada Pria ( RHOMA IRAMA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M8S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "wECuGQD6zrw",
+    "snippet": {
+     "publishedAt": "2025-02-27T06:27:20Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Cinta Segitiga - Karaoke Nada Pria ( INTAN ALI )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "smZarS8pNu4",
+    "snippet": {
+     "publishedAt": "2025-02-22T04:09:47Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Galau - Karaoke Nada Wanita ( CICI FARAMIDA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Z5cjxwrkvjQ",
+    "snippet": {
+     "publishedAt": "2025-02-17T08:58:17Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Tak Setia - Karaoke Nada Pria ( MEGGY Z )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "N9agsajhOwU",
+    "snippet": {
+     "publishedAt": "2025-02-13T07:26:57Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Awet Muda - Karaoke Nada Wanita ( RHOMA IRAMA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "iE0cUIkhKHI",
+    "snippet": {
+     "publishedAt": "2025-02-05T02:15:54Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Aku Bukan Rahwana - Karaoke Nada Pria ( NASSAR )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "hFMejW5SQig",
+    "snippet": {
+     "publishedAt": "2025-01-30T07:48:10Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Tujuh Purnama - Karaoke Nada Wanita ( NOER HALIMAH )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M19S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "aOL5iEwlMEo",
+    "snippet": {
+     "publishedAt": "2025-01-26T08:05:56Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Tiga Hari Tiga Malam - Karaoke Nada Wanita ( RIA BONITA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ePotI_YfduA",
+    "snippet": {
+     "publishedAt": "2025-01-24T00:56:07Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Air Mata Cinta - Karaoke Nada Wanita ( MANDAR MAHESTA )",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M58S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "7TNu-LVbULU",
+    "snippet": {
+     "publishedAt": "2025-01-13T10:50:38Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Sasaran Emosi Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "l9eCTLnhlRE",
+    "snippet": {
+     "publishedAt": "2025-01-07T09:01:29Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Terlambat Sudah Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M22S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "bTEZSYprtSU",
+    "snippet": {
+     "publishedAt": "2025-01-03T14:44:57Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Serigala Berbulu Domba Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M17S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "C947uGV073M",
+    "snippet": {
+     "publishedAt": "2024-12-30T20:43:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Cinta dan Dilema Nada Pria Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6dFRoYgNz7w",
+    "snippet": {
+     "publishedAt": "2024-12-24T20:43:11Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Ini Jaman Uang Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M12S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "p_KSNnTStQc",
+    "snippet": {
+     "publishedAt": "2024-12-05T15:59:33Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Rahasia Cinta Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M10S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "M0J-0rYoK0c",
+    "snippet": {
+     "publishedAt": "2024-11-20T02:29:34Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Laila Canggung Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "2Zn-HsiQkDA",
+    "snippet": {
+     "publishedAt": "2024-10-26T02:00:06Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Gara Gara Sebotol Minuman Nada Wanita Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "z4FIfndMLnM",
+    "snippet": {
+     "publishedAt": "2024-10-12T12:31:10Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Surat Merah - Nada Pria Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT9M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "g60IcSXaees",
+    "snippet": {
+     "publishedAt": "2024-10-02T21:02:08Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Dana Asmara Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M37S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6Ps36LGVhyI",
+    "snippet": {
+     "publishedAt": "2024-09-20T07:42:55Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Prasangka Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M55S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JPOySq9nKg4",
+    "snippet": {
+     "publishedAt": "2024-09-07T08:26:46Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Citra Cinta - Nada Wanita Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "kTppJGJXgBw",
+    "snippet": {
+     "publishedAt": "2024-08-29T02:30:22Z",
+     "channelId": "UCwfT0ehINRqIeRUjTzi_fFA",
+     "title": "Dua Kursi Karaoke Tanpa Vokal",
+     "channelTitle": "Musik Keyboard Karaoke",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "AxwtIlv-xi0",
+    "snippet": {
+     "publishedAt": "2026-11-28T12:30:14Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "DAHLIA - Karaoke Koplo Nada Wanita ( DENNY CAKNAN )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M37S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4CJBk23Y4ps",
+    "snippet": {
+     "publishedAt": "2026-11-14T12:45:26Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "PULUNG - Karaoke Koplo Nada Wanita ( DENNY CAKNAN )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "p8nDowAN_F0",
+    "snippet": {
+     "publishedAt": "2026-08-22T09:00:33Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "DI BALIK PENANTIAN - Karaoke Koplo Nada Wanita ( Yulia Citra )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-cIhbAnwhB0",
+    "snippet": {
+     "publishedAt": "2026-08-21T09:00:02Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "DI BALIK PENANTIAN - Karaoke Koplo Nada Pria ( Yulia Citra )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "YZK-LrH9P3E",
+    "snippet": {
+     "publishedAt": "2026-08-15T09:00:22Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "GEOGRAFI TRESNO - Karaoke Koplo Nada Wanita ( Era Syaqira ) - Gunung Kawi Gunung Semeru",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "k70OhmEBPso",
+    "snippet": {
+     "publishedAt": "2026-08-15T06:00:04Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "GEOGRAFI TRESNO - Karaoke Koplo Nada Pria ( Era Syaqira ) - Gunung Kawi Gunung Semeru",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JyjoV7Yg0RQ",
+    "snippet": {
+     "publishedAt": "2026-08-12T09:00:35Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "JANGAN PAKSA RINDU - Karaoke Koplo Nada Wanita ( Ifan Seventeen ) Bila memang kau tak bisa bersama",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "F2lmpoHiNNU",
+    "snippet": {
+     "publishedAt": "2026-08-12T06:15:35Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "JANGAN PAKSA RINDU - Karaoke Koplo Nada Pria ( Ifan Seventeen ) Bila memang kau tak bisa bersama",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6F2NuF3EmNk",
+    "snippet": {
+     "publishedAt": "2026-08-08T09:00:17Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "SUMANDHING - Karaoke Koplo Nada Wanita (  Esa Risty ft. Wahyu F Giri  )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "QGt3rmY26ms",
+    "snippet": {
+     "publishedAt": "2026-08-08T07:15:05Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "SUMANDHING - Karaoke Koplo Nada Pria (  Esa Risty ft. Wahyu F Giri  )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5kP2PPIwD6M",
+    "snippet": {
+     "publishedAt": "2026-08-07T09:00:20Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "RAISO NGAPUSI 2 - Karaoke Koplo Nada Wanita ( TEKOMLAKU Ft Ervinsof )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "lUhMLM4_teA",
+    "snippet": {
+     "publishedAt": "2026-08-07T07:30:22Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "RAISO NGAPUSI 2 - Karaoke Koplo Nada Pria ( TEKOMLAKU Ft Ervinsof )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yJvWOviChPs",
+    "snippet": {
+     "publishedAt": "2026-08-03T09:00:33Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "JALARANING TRESNA - Karaoke Koplo Nada Wanita ( CINDI CINTYA FEAT ILHAM PRADANA )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ipvuvl4woRo",
+    "snippet": {
+     "publishedAt": "2026-08-03T08:22:14Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "JALARANING TRESNA - Karaoke Koplo Nada Pria ( CINDI CINTYA FEAT ILHAM PRADANA )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "voY8mpugTrs",
+    "snippet": {
+     "publishedAt": "2026-03-23T09:01:13Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "AIR MATA PERPISAHAN - Karaoke Koplo Nada Wanita ( Tommy J Pisa  )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JSDfbWkqjX4",
+    "snippet": {
+     "publishedAt": "2026-03-22T09:00:32Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "DEBU DEBU JALANAN - Karaoke Koplo Nada Wanita ( Imam S. Arifin )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M4S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Uf1j_-S_sf4",
+    "snippet": {
+     "publishedAt": "2026-03-21T09:00:40Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "TERHANYUT DALAM KEMESRAAN - Karaoke Koplo Nada Wanita ( Ikke Nurjanah )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "GBS990qYgAM",
+    "snippet": {
+     "publishedAt": "2026-03-20T09:00:19Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "TAK BERDAYA - Karaoke Koplo Nada Wanita ( Meggy Z )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "vJwcOhPs3k0",
+    "snippet": {
+     "publishedAt": "2026-03-19T09:01:31Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "MANDI MADU - Karaoke Koplo Nada Wanita ( Elvie Sukaesih )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M40S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "gv2aTQW1pog",
+    "snippet": {
+     "publishedAt": "2026-03-18T09:01:06Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "NEGORO ANGIN - Karaoke Koplo Nada Wanita ( Denny Caknan )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M32S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "H-etrhiXaa4",
+    "snippet": {
+     "publishedAt": "2026-03-18T08:26:11Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "NEGORO ANGIN - Karaoke Koplo Nada Pria ( Denny Caknan )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M32S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "jbANzXxZiW4",
+    "snippet": {
+     "publishedAt": "2026-03-17T09:01:04Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "HITAM - Karaoke Koplo Nada Wanita ( Rita Sugiarto )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "DcyYWRMWUao",
+    "snippet": {
+     "publishedAt": "2026-03-16T09:00:30Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "BIARLAH BULAN BICARA - Karaoke Koplo Nada Wanita  ( BROERY MARANTIKA )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-YhGN19z1iY",
+    "snippet": {
+     "publishedAt": "2026-03-16T08:15:00Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "BIARLAH BULAN BICARA - Karaoke Koplo Nada Pria  ( BROERY MARANTIKA )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Nuz5dkGmRhI",
+    "snippet": {
+     "publishedAt": "2026-03-15T02:00:17Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "JODOH - Karaoke Koplo Nada Wanita ( Manis Manja )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M27S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "cKWHN98VGVI",
+    "snippet": {
+     "publishedAt": "2026-03-14T09:00:52Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "GULA GULA - Karaoke Koplo Nada Wanita ( Elvie Sukaesih )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_S-CJgDAzI8",
+    "snippet": {
+     "publishedAt": "2026-03-13T09:00:53Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "SELIMUT BIRU - Karaoke Koplo Nada Wanita ( Mega Mustika )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "PK5ViMUKaq0",
+    "snippet": {
+     "publishedAt": "2026-03-11T09:00:30Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "BAPAKKU DOKTER CINTA - Karaoke Koplo Nada Wanita ( GAMMA1 )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "WwWiQcNa7tE",
+    "snippet": {
+     "publishedAt": "2026-03-11T08:15:01Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "BAPAKKU DOKTER CINTA - Karaoke Koplo Nada Pria ( GAMMA1 )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "PfUAlJW7Iak",
+    "snippet": {
+     "publishedAt": "2026-03-10T09:00:27Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "RINDU SERINDU RINDUNYA - Karaoke Koplo Nada Wanita ( SPOON )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RlpOL89TCHA",
+    "snippet": {
+     "publishedAt": "2026-03-10T08:15:01Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "RINDU SERINDU RINDUNYA - Karaoke Koplo Nada Pria ( SPOON )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "KDO7X1O2Rhk",
+    "snippet": {
+     "publishedAt": "2026-03-07T09:00:21Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "KUSUMA WIJAYA - Karaoke Koplo Nada Wanita ( Pawestri )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Kb7YHfvqFoQ",
+    "snippet": {
+     "publishedAt": "2026-03-07T08:02:33Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "KUSUMA WIJAYA - Karaoke Koplo Nada Pria ( Pawestri )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "SXQa7_imDhM",
+    "snippet": {
+     "publishedAt": "2026-03-06T13:00:51Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "CINTA PERTAMA - Karaoke Koplo Nada Wanita ( Gamma1 )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M1S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "IgF4dLKEyEI",
+    "snippet": {
+     "publishedAt": "2026-03-06T12:30:25Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "CINTA PERTAMA - Karaoke Koplo Nada Pria ( Gamma1 )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M1S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "QU8LYpApaEE",
+    "snippet": {
+     "publishedAt": "2026-03-06T09:30:24Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "CINTA LUAR BIASA - Karaoke Koplo Nada Wanita ( Yaya Nadila )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M8S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yIWcHNuuwV4",
+    "snippet": {
+     "publishedAt": "2026-03-06T09:10:05Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "CINTA LUAR BIASA - Karaoke Koplo Nada Wanita ( Yaya Nadila )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M8S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "H8KgM8feTLE",
+    "snippet": {
+     "publishedAt": "2026-03-04T09:00:20Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "DEMI KOWE - Karaoke Koplo Nada Wanita ( Pendhoza )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5NzYBuB0TCo",
+    "snippet": {
+     "publishedAt": "2026-03-04T08:30:02Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "DEMI KOWE - Karaoke Koplo Nada Pria ( Pendhoza )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "rdqcpOp2LJ0",
+    "snippet": {
+     "publishedAt": "2026-03-03T09:01:08Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "NRESNANI - Karaoke Koplo Nada Wanita ( LAVORA Ft. Damara De  )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "laUQouWl6jg",
+    "snippet": {
+     "publishedAt": "2026-03-03T08:30:34Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "NRESNANI - Karaoke Koplo Nada Pria ( LAVORA Ft. Damara De  )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "3vA-GdNKfK8",
+    "snippet": {
+     "publishedAt": "2026-02-28T09:24:19Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "AKSARA - Karaoke Koplo Nada Wanita ( HAPPY ASMARA feat. VICKY PRAZ )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-msEA5oAYnI",
+    "snippet": {
+     "publishedAt": "2026-02-28T09:00:00Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "AKSARA - Karaoke Koplo Nada Pria ( HAPPY ASMARA feat. VICKY PRAZ )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "1ESPgHaeB1I",
+    "snippet": {
+     "publishedAt": "2026-02-27T09:00:02Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "CINTA MULIA - Karaoke Koplo Nada Wanita ( KOES PLUS )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "pS8X2hSx0jE",
+    "snippet": {
+     "publishedAt": "2026-02-27T08:01:05Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "CINTA MULIA - Karaoke Koplo Nada Pria ( KOES PLUS )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "V7mWaWYG9Wg",
+    "snippet": {
+     "publishedAt": "2026-02-21T01:00:40Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "SPONTAN TANPA UHUY - Karaoke Koplo Nada Wanita ( DEABDIL )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "yCP9oU4tOas",
+    "snippet": {
+     "publishedAt": "2026-02-21T00:54:20Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "SPONTAN TANPA UHUY - Karaoke Koplo Nada Pria ( DEABDIL )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "r66BUUKAhLw",
+    "snippet": {
+     "publishedAt": "2026-02-19T10:01:13Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "NGAMEN 4 - Karaoke Koplo Nada Wanita ( Eny Sagita )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "xXzh0F0B51Q",
+    "snippet": {
+     "publishedAt": "2026-02-19T09:01:22Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "NGAMEN 4 - Karaoke Koplo Nada Pria ( Eny Sagita )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "9YNyIi16Wz4",
+    "snippet": {
+     "publishedAt": "2026-02-14T09:00:21Z",
+     "channelId": "UCnhGGwKnazXyAJkyfQ-4KGQ",
+     "title": "GADIS MANIS KALIMANTAN - Karaoke Koplo Nada Cewek ( Syahriyadi )",
+     "channelTitle": "XG KARAOKE MUSIC",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M10S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "WCYr6m_7U9c",
+    "snippet": {
+     "publishedAt": "2026-11-27T01:01:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "TAMU MALAM MINGGU - Karaoke Nada Wanita [ ENDANG TRISWATI ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M22S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "pYYYYIoQg4s",
+    "snippet": {
+     "publishedAt": "2026-11-13T01:02:08Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SETANGKAI BUNGA PADI - Karaoke Nada Wanita [ SANTA HOKY ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "l-x4oGfnj-k",
+    "snippet": {
+     "publishedAt": "2026-10-30T01:01:10Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "CEMARA BIRU - Karaoke Nada Wanita [ NOER HALIMAH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M38S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "gTcqVdha8Zw",
+    "snippet": {
+     "publishedAt": "2026-10-16T01:01:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SECANGKIR MADU MERAH - Karaoke Nada Wanita [ ITJE TRISNAWATI ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M51S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6qZu4vLB1sE",
+    "snippet": {
+     "publishedAt": "2026-10-02T01:01:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "MIMPI MANIS - Karaoke Nada Wanita [ DEWI PERSIK ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "lLR_Mm2Cdzk",
+    "snippet": {
+     "publishedAt": "2026-09-18T00:58:10Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "DENDAM KEBENCIAN - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "kAl2UguhBY8",
+    "snippet": {
+     "publishedAt": "2026-09-04T01:00:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "AKU DILAHIRKAN UNTUK SIAPA - Karaoke Nada Wanita [ ASEP IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M26S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "c-V2raF8Muk",
+    "snippet": {
+     "publishedAt": "2026-08-21T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "PERCUMA - Karaoke Nada Wanita [ RITA SUGIARTO ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M37S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "BqEb5_TFRWc",
+    "snippet": {
+     "publishedAt": "2026-08-08T01:01:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "MAWAR DITANGAN MELATI DIPELUKAN - Karaoke Nada Wanita || NAIS LARASATI",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M6S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Dhmhb67Arm8",
+    "snippet": {
+     "publishedAt": "2026-07-31T01:01:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SEBUAH NAMA - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "qOczXVW8MoM",
+    "snippet": {
+     "publishedAt": "2026-07-17T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "PRAU LAYAR - Karaoke Nada Wanita [ NELLA KHARISMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M7S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "newyOTidOME",
+    "snippet": {
+     "publishedAt": "2026-07-03T01:01:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "PESTA PANEN - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M38S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "bDvkvaIOrWs",
+    "snippet": {
+     "publishedAt": "2026-06-19T01:02:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "BAYANGANMU - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "NSMfLcv9OEE",
+    "snippet": {
+     "publishedAt": "2026-06-05T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "JANUR KUNING - Karaoke Nada Wanita [ NOER HALIMAH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M16S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "1JAmUhsBKUU",
+    "snippet": {
+     "publishedAt": "2026-05-29T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "TERKESAN - Karaoke Nada Wanita [ LESTI ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "FiqSOnwYAx0",
+    "snippet": {
+     "publishedAt": "2026-05-14T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "GADIS MANIS KALIMANTAN - Karaoke Nada Wanita [ SYAHRIYADI ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ZgA9XwpDNxs",
+    "snippet": {
+     "publishedAt": "2026-05-01T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "MANDI MADU - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Q495puSRE88",
+    "snippet": {
+     "publishedAt": "2026-04-17T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "ANGIN - Karaoke Nada Wanita [ LESTI ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JiFLvPb_Av8",
+    "snippet": {
+     "publishedAt": "2026-04-03T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "TEMAN BIASA - Karaoke Nada Wanita [ RITA SUGIARTO ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M20S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "BBwevt0wzQM",
+    "snippet": {
+     "publishedAt": "2026-03-21T06:15:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SEBOTOL MINUMAN - Karaoke Nada Wanita [ TITIEK NUR ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "U8RwImoLEsA",
+    "snippet": {
+     "publishedAt": "2026-03-06T01:00:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "PERTEMUAN - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "f5PGdntdNpM",
+    "snippet": {
+     "publishedAt": "2026-02-13T01:00:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "ILALANG - Karaoke Nada Wanita [ MACHICHA MOCHTAR ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M12S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "hYxL-HXAAVA",
+    "snippet": {
+     "publishedAt": "2026-02-06T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "DASI DAN GINCU - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M13S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "06GuRkse4ls",
+    "snippet": {
+     "publishedAt": "2026-01-30T06:55:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "CUMA KAMU - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "jE_2a7uXnS0",
+    "snippet": {
+     "publishedAt": "2026-01-23T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SEPERTI MATI LAMPU - Karaoke Nada Wanita [ NASSAR ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M22S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "boCwVO2yA0M",
+    "snippet": {
+     "publishedAt": "2026-01-16T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "IJUK - Karaoke Nada Wanita [ IYETH BUSTAMI ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M21S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "urFwI2uebu8",
+    "snippet": {
+     "publishedAt": "2026-01-09T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "PERIH - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M11S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "77mayez4CpU",
+    "snippet": {
+     "publishedAt": "2026-01-04T01:49:16Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "JANGAN TUNGGU LAMA LAMA - Karaoke Nada Rendah Wanita [ CICI FARAMIDA / VALEN DA7 ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M38S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Hv2sSCUjuaQ",
+    "snippet": {
+     "publishedAt": "2026-01-03T04:31:35Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "JANGAN TUNGGU LAMA LAMA - Karaoke Nada Wanita [ CICI FARAMIDA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M43S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "v9u66CWzGWM",
+    "snippet": {
+     "publishedAt": "2026-01-02T07:00:07Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "KANDAS - Karaoke Nada Wanita [ EVIE TAMALA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M15S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ulPMp2ikRn8",
+    "snippet": {
+     "publishedAt": "2025-12-26T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "BULAN DIRANTING CEMARA - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RaHvvg-PX5E",
+    "snippet": {
+     "publishedAt": "2025-12-19T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "DITELAN ALAM - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M54S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "azWKf16so3w",
+    "snippet": {
+     "publishedAt": "2025-12-12T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "CINTA RAHASIA - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M45S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "NXdvkVzJOwU",
+    "snippet": {
+     "publishedAt": "2025-12-05T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "BAHTERA CINTA - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M57S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "L4qKoV_pVvE",
+    "snippet": {
+     "publishedAt": "2025-12-02T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "KATA PUJANGGA - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M9S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "kQDbAXoMAWw",
+    "snippet": {
+     "publishedAt": "2025-11-21T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "NASIB BUNGA - Karaoke Nada Wanita [ NOER HALIMAH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M52S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "c_ddMnNdfTY",
+    "snippet": {
+     "publishedAt": "2025-11-07T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "BARU TERASA - Karaoke Nada Wanita [ NASSAR ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M43S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "E__w6QBHyIM",
+    "snippet": {
+     "publishedAt": "2025-10-24T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "GELAS RETAK - Karaoke Nada Wanita [ MANSYUR S ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M45S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "6oqL39qsclw",
+    "snippet": {
+     "publishedAt": "2025-10-17T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SEGUDANG RINDU - Karaoke Nada Wanita [ CAMELIA MALIK ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "EaV7RyYUbQE",
+    "snippet": {
+     "publishedAt": "2025-10-10T06:08:11Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "SEMUA UNTUKMU - Karaoke Nada Wanita [ MACHICHA MOCHTAR ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M28S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "muWzIPyBrUw",
+    "snippet": {
+     "publishedAt": "2025-09-27T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "GELANDANGAN - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "nN36Q-avzMk",
+    "snippet": {
+     "publishedAt": "2025-09-12T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "KOPI DANGDUT - Karaoke Nada Wanita [ FAHMI SHAHAB ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M44S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "LYyOMUKPjwY",
+    "snippet": {
+     "publishedAt": "2025-08-29T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "BINTANG PENTAS - Karaoke Nada Wanita [ DEWI PERSIK ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M19S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RkaLS8ZNvqY",
+    "snippet": {
+     "publishedAt": "2025-08-15T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "CINTA SEGITIGA - Karaoke Nada Wanita [ RITA SUGIARTO ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "oeXv_CsBgHw",
+    "snippet": {
+     "publishedAt": "2025-08-01T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "RINDU BERAT - Karaoke Nada Wanita [ CAMELIA MALIK / NISA DA7 ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT6M10S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-BusNCYKktE",
+    "snippet": {
+     "publishedAt": "2025-07-25T06:55:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "BERCANDA - Karaoke Nada Wanita [ ELVY SUKAESIH ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "DUsYvBAgrCk",
+    "snippet": {
+     "publishedAt": "2025-07-18T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "GULALI - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M29S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "d1Nkc8gkRZ8",
+    "snippet": {
+     "publishedAt": "2025-07-04T07:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "NADA NADA CINTA - Karaoke Nada Wanita [ EVIE TAMALA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M35S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_r50pQ7b79s",
+    "snippet": {
+     "publishedAt": "2025-06-24T01:00:06Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "TERPAKSA - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M36S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "fodO2zoNDo8",
+    "snippet": {
+     "publishedAt": "2025-06-11T02:07:16Z",
+     "channelId": "UCYtkWIV3ds8qFj8k_Ov0yXA",
+     "title": "PENASARAN - Karaoke Nada Wanita [ RHOMA IRAMA ]",
+     "channelTitle": "PLAYER KARAOKE",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M53S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "nmXxpmXgCco",
+    "snippet": {
+     "publishedAt": "2026-11-27T14:18:10Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - UMANG DI KALBU - Serunting Jaya",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M19S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VGJiziDCcSc",
+    "snippet": {
+     "publishedAt": "2026-11-27T14:07:47Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE  NADA PRIA - UMANG DI KALBU - Serunting Jaya",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M19S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "pHzwullEmSI",
+    "snippet": {
+     "publishedAt": "2026-11-26T08:09:42Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA PRIA - PENYESALAN - Titiek nur",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RbQddZ2owGs",
+    "snippet": {
+     "publishedAt": "2026-11-26T07:50:11Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA WANITA - PENYESALAN - Titiek Nur",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M46S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "HdqjhmUiI94",
+    "snippet": {
+     "publishedAt": "2026-11-24T14:33:53Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU BENGKULU NADA PRIA - INDUI BATON TAON",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "J2qNS7eUB00",
+    "snippet": {
+     "publishedAt": "2026-11-24T14:22:53Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - ARANG ABIH BASI BINASO - Carlos",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "rUmMizJ3zvo",
+    "snippet": {
+     "publishedAt": "2026-11-20T13:24:24Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA LAGU JAMBI - MALANG BACINTO - Yogi Saputra",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ybxxskuHP-E",
+    "snippet": {
+     "publishedAt": "2026-11-18T16:07:39Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU JAMBI NADA PRIA - MALANG BACINTO - Yogi saputra",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_yGh9gor8PE",
+    "snippet": {
+     "publishedAt": "2026-11-17T15:31:55Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA WANITA TEMPO CEPAT - DERITA - Rhoma irama",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "mlUww4Xm7eI",
+    "snippet": {
+     "publishedAt": "2026-11-14T13:15:26Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA WANITA - JAM 7 - Mansyur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M6S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "SqT0eybShpA",
+    "snippet": {
+     "publishedAt": "2026-11-14T13:04:19Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT - CINTA BAN MOTOR - Jaja Mihardja",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M18S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "GvsWkOXpCBk",
+    "snippet": {
+     "publishedAt": "2026-11-11T07:20:37Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA PRIA - DERITA - Rhoma irama - TEMPO CEPAT",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M23S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "LECAarISemA",
+    "snippet": {
+     "publishedAt": "2026-11-06T06:57:38Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT - JAM 7 - Mansyur s",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M6S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "p-IWS-uPXHE",
+    "snippet": {
+     "publishedAt": "2026-11-05T04:17:05Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA PRIA - SURATAN - Rhoma irama",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "RLZTTllw8dg",
+    "snippet": {
+     "publishedAt": "2026-11-05T04:07:36Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - ARANG ABIH BASI BINASO - Carlos",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "lVK4QkimPeY",
+    "snippet": {
+     "publishedAt": "2026-11-02T06:51:06Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU DAERAH JAMBI - KASIH KA ADIK",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "x_4t9JBMfPo",
+    "snippet": {
+     "publishedAt": "2026-11-01T13:49:29Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA WANITA - SURATAN - Rhoma irama",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M50S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ovlb4zhPZik",
+    "snippet": {
+     "publishedAt": "2026-10-29T09:47:20Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - DERITA CINTA - Mansyur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "7Fajewx_LwA",
+    "snippet": {
+     "publishedAt": "2026-10-27T16:00:20Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA PRIA - DERITA CINTA - Mansyur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT3M56S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4IvtO2t3r0s",
+    "snippet": {
+     "publishedAt": "2026-10-22T16:06:30Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - NASIBKU - Rhoma irama",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "cUmYMA0uQ7k",
+    "snippet": {
+     "publishedAt": "2026-10-22T15:59:10Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DAERAH BENGKULU NADA WANITA - INDUI BATAON TAON - Nokawita",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M2S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "gqJ4AFzMUfA",
+    "snippet": {
+     "publishedAt": "2026-10-15T15:19:48Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU KERINCI NADA WANITA - HIDUP MUNUMPANG",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M54S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JATCfGduIgY",
+    "snippet": {
+     "publishedAt": "2026-10-13T17:11:27Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - NASIBKU - Rhoma Irama Tempo Cepat",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT7M42S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "-w8mv6Loj8w",
+    "snippet": {
+     "publishedAt": "2026-10-10T13:23:03Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA WANITA - JANGAN TUDUH AKU - Mansyur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5o5XY96jHjA",
+    "snippet": {
+     "publishedAt": "2026-10-08T05:50:19Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - HIDUP MUNUMPANG - At Majar Idris",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M58S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "wFwV--1veCg",
+    "snippet": {
+     "publishedAt": "2026-10-07T14:26:36Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA PRIA - JANGAN TUDUH AKU - Mansyur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M49S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "lCUpD-EnbaY",
+    "snippet": {
+     "publishedAt": "2026-10-06T14:30:40Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - RAYU RAYU",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M7S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "JEy0O9azvFI",
+    "snippet": {
+     "publishedAt": "2026-09-22T13:09:49Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU DAERAH KERINCI NADA WANITA - MURAJUK HILANG",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M58S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "UFezQOpP0o4",
+    "snippet": {
+     "publishedAt": "2026-09-15T05:08:17Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - AYIK LUPAK (Santet Balabuh)  - WO IN",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M17S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "R7dCx9909bk",
+    "snippet": {
+     "publishedAt": "2026-09-15T04:50:05Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA WANITA - RAYU RAYU - Elvy Sukaesih",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M7S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "nhS7wNrV_hk",
+    "snippet": {
+     "publishedAt": "2026-09-14T02:50:02Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU KERINCI NADA WANITA - AYIE MATO BAWANG",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M47S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "4KHXSijesR0",
+    "snippet": {
+     "publishedAt": "2026-09-14T02:41:26Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU JAMBI NADA PRIA - AYIK LUPAK (Santet Balabuh) - WO IN",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M17S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "wYOk567Po74",
+    "snippet": {
+     "publishedAt": "2026-09-11T15:35:17Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU KERINCI - AYIE MATO BAWANG - NADA PRIA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M47S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "ak_RJU64lqk",
+    "snippet": {
+     "publishedAt": "2026-09-10T14:22:40Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE KERINCI NADA PRIA - MURAJUK HILANG",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M58S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "qjBZBmwIQUw",
+    "snippet": {
+     "publishedAt": "2026-09-09T07:09:03Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - UNTUK APA LAGI",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "0O2RkTBwzcQ",
+    "snippet": {
+     "publishedAt": "2026-09-09T07:01:36Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT - BERTOBAT - Hamdan ATT",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M24S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "X7Rq8aGMy1o",
+    "snippet": {
+     "publishedAt": "2026-09-07T07:19:19Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - LAGI LAGI CINTA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M27S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "elH8i1dOt8w",
+    "snippet": {
+     "publishedAt": "2026-09-07T06:59:06Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - KUSIRAM TAK BASAH - Mansyur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "Q1_nz3dyT5c",
+    "snippet": {
+     "publishedAt": "2026-09-07T06:52:34Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE - UNTUK APA LAGI - NADA PRIA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M25S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "9Ar3cpj7-mo",
+    "snippet": {
+     "publishedAt": "2026-09-03T15:01:37Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - LAGI LAGI CINTA - RHOMA IRAMA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M27S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "5ypQkoT8L5Y",
+    "snippet": {
+     "publishedAt": "2026-08-28T15:07:56Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE - KUSIRAM TAK BASAH - Mansyur S Nada PRIA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M39S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "OqQ3uHx1npY",
+    "snippet": {
+     "publishedAt": "2026-08-27T09:02:38Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - MAKAN DARAH",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "XzxApjk5gbs",
+    "snippet": {
+     "publishedAt": "2026-08-27T08:55:11Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - PURAJO DAK JADI",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M57S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "VIj-68hNcIc",
+    "snippet": {
+     "publishedAt": "2026-08-18T14:35:31Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT -  MAKAN DARAH - Nada Wanita",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M3S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "_FSZckTUgIQ",
+    "snippet": {
+     "publishedAt": "2026-08-17T12:51:57Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE LAGU KERINCI - PURAJO DAK JADI - NADA WANITA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M57S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "CF4he4EWMxI",
+    "snippet": {
+     "publishedAt": "2026-08-15T03:20:29Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA PRIA - BERCANDA - Elvy Sukaesih",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT5M27S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "TRgaZu_GXW4",
+    "snippet": {
+     "publishedAt": "2026-08-15T03:13:52Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - GARA GARA CINTA - Mansur S",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "QL0W5kX27Mo",
+    "snippet": {
+     "publishedAt": "2026-08-15T02:07:31Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT - GARA-GARA CINTA - Mansur S - NADA PRIA",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M31S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "DdLCIcRDzpI",
+    "snippet": {
+     "publishedAt": "2026-08-13T16:06:47Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE NADA WANITA - KODRAT - Leo Waldy",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   },
+   {
+    "id": "W0w7T4_FhDU",
+    "snippet": {
+     "publishedAt": "2026-08-13T15:41:32Z",
+     "channelId": "UC6V2t6ndmhK2LjlZOWZfeaQ",
+     "title": "KARAOKE DANGDUT NADA PRIA - KODRAT - Leo Waldy",
+     "channelTitle": "ALENCI Chanel",
+     "defaultAudioLanguage": "id"
+    },
+    "contentDetails": {
+     "duration": "PT4M59S"
+    },
+    "status": {
+     "embeddable": true
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,571 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. The values here are the classic "Stage" theme; every themed
+ * screen sets the same custom properties inline on its .theme-root from
+ * src/themes (see themeStyle), so Tailwind utilities like bg-surface or
+ * text-spotlight follow whichever theme the room is on.
+ */
+@theme {
+  --color-bg: #1e1636;
+  --color-surface: #2a2048;
+  --color-raised: #3a2e5e;
+  --color-line: #5a4c86;
+  --color-ink: #fff4e2;
+  --color-muted: #cdbfe3;
+  --color-accent: #ffb23f;
+  --color-on-accent: #1e1636;
+  --color-spotlight: #ff7aa2;
+  --color-on-spotlight: #1e1636;
+  --color-danger: #ff8a7a;
+  --color-on-danger: #1e1636;
+  --color-focus: #7df9e0;
+
+  --font-body: var(--font-atkinson), var(--font-anuphan), system-ui, sans-serif;
+  --font-display: var(--font-marquee), var(--font-anuphan), system-ui, sans-serif;
+
+  --radius-pill: 999px;
+}
+
+/*
+ * Safe-area insets (notch, home indicator) in one place, so every phone screen
+ * uses the same values and tests can simulate them by overriding these.
+ */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    font-family: var(--font-body);
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-size: 1.0625rem;
+    line-height: 1.45;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  button,
+  [role="button"],
+  summary {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  ::selection {
+    background: var(--color-spotlight);
+    color: var(--color-on-spotlight);
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Theme root and display type                                                 */
+/* -------------------------------------------------------------------------- */
+
+.theme-root {
+  position: relative;
+  isolation: isolate;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-ink);
+}
+
+/* Display text: the theme's face, weight, tracking and case. */
+.display {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight, 800);
+  letter-spacing: var(--display-tracking, 0);
+  line-height: 0.95;
+  text-wrap: balance;
+}
+.display-case {
+  text-transform: var(--display-case, none);
+}
+
+/*
+ * TV screens. The page may be a TV browser, or a laptop, tablet or phone that
+ * is mirrored to the TV, so every TV screen lives in a 16:9 stage, as large as
+ * fits and centred; the theme background fills the rest of the window.
+ * 1em = 1/80 of the stage width: 24px on a 1080p stage.
+ */
+.tv-scale {
+  --stage-w: min(100vw, calc(100dvh * 16 / 9));
+  font-size: calc(var(--stage-w) * 0.0125);
+  height: 100dvh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+.tv-stage {
+  position: relative;
+  width: var(--stage-w);
+  height: calc(var(--stage-w) * 9 / 16);
+  overflow: hidden;
+}
+
+/* Clamp long titles without hiding them from screen readers. */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Background animations (registry in src/themes/animations)                   */
+/* -------------------------------------------------------------------------- */
+
+.theme-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.marquee-glow {
+  overflow: hidden;
+}
+.marquee-glow span {
+  position: absolute;
+  width: 70vmax;
+  height: 70vmax;
+  border-radius: 50%;
+  opacity: 0.32;
+  will-change: transform;
+}
+.marquee-glow span:first-child {
+  left: -25vmax;
+  top: -30vmax;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-spotlight) 55%, transparent),
+    transparent
+  );
+  animation: glow-drift 26s ease-in-out infinite alternate;
+}
+.marquee-glow span:last-child {
+  right: -30vmax;
+  bottom: -35vmax;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-accent) 50%, transparent),
+    transparent
+  );
+  animation: glow-drift 32s ease-in-out -8s infinite alternate-reverse;
+}
+@keyframes glow-drift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(12vmax, 8vmax);
+  }
+}
+
+/* Ornaments along the top edge of a TV screen. */
+.ornament {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3.2em;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bulb-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.2em;
+  height: 1.6em;
+}
+.bulb-row i {
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0.6em var(--color-accent);
+  animation: bulb-chase 1.2s steps(1, end) infinite;
+}
+@keyframes bulb-chase {
+  0%,
+  66% {
+    opacity: 1;
+  }
+  67%,
+  100% {
+    opacity: 0.25;
+  }
+}
+
+.fairy-lights .fairy-wire {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 2.4em;
+}
+.fairy-lights .fairy-wire path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--color-ink) 35%, transparent);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+.fairy-bulbs {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: space-around;
+}
+.fairy-bulbs i {
+  position: relative;
+  width: 0.5em;
+  height: 0.75em;
+  border-radius: 50% 50% 45% 45%;
+  transform: translateY(-0.4em);
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+.fairy-bulbs i[data-hue="0"] {
+  background: #ff5a4f;
+  box-shadow: 0 0 0.9em #ff5a4f;
+}
+.fairy-bulbs i[data-hue="1"] {
+  background: #ffd36b;
+  box-shadow: 0 0 0.9em #ffd36b;
+}
+.fairy-bulbs i[data-hue="2"] {
+  background: #59d98e;
+  box-shadow: 0 0 0.9em #59d98e;
+}
+.fairy-bulbs i[data-hue="3"] {
+  background: #8fd8ff;
+  box-shadow: 0 0 0.9em #8fd8ff;
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.gold-rule {
+  height: 0.8em;
+}
+.gold-rule span {
+  position: absolute;
+  left: 2em;
+  right: 2em;
+  top: 0.9em;
+  height: 0.14em;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-accent) 15%,
+    var(--color-spotlight) 50%,
+    var(--color-accent) 85%,
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: shimmer 6s linear infinite;
+}
+@keyframes shimmer {
+  from {
+    background-position: 0% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Motion that answers people                                                  */
+/* -------------------------------------------------------------------------- */
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise-in {
+  animation: rise-in 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes name-light-up {
+  0% {
+    opacity: 0;
+    letter-spacing: 0.3em;
+    filter: brightness(2);
+  }
+  60% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    letter-spacing: var(--display-tracking, 0);
+    filter: none;
+  }
+}
+.name-light-up {
+  animation: name-light-up 1100ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes turn-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-spotlight) 70%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 0.6rem color-mix(in srgb, var(--color-spotlight) 0%, transparent);
+  }
+}
+.turn-pulse {
+  animation: turn-pulse 1.6s ease-out infinite;
+}
+
+@keyframes interstitial-bar {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* "Report a problem": a bottom sheet on phones, a centred dialog when wide    */
+/* -------------------------------------------------------------------------- */
+
+.report-sheet {
+  width: min(30rem, 100%);
+  max-width: 100%;
+  max-height: calc(100dvh - var(--safe-top) - 1rem);
+  margin: auto auto 0;
+  padding: 1.25rem 1.25rem calc(1.25rem + var(--safe-bottom));
+  overflow-y: auto;
+  border: 1px solid var(--color-line);
+  border-bottom: 0;
+  border-radius: 1.25rem 1.25rem 0 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: 0 -1rem 3rem rgb(0 0 0 / 0.4);
+}
+.report-sheet[open] {
+  animation: sheet-up 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.report-sheet::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(2rem);
+    opacity: 0;
+  }
+}
+@media (min-width: 768px) {
+  .report-sheet {
+    margin: auto;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--color-line);
+    border-radius: 1.25rem;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Reactions: the phone's pop, the TV's lane beside the player                 */
+/* -------------------------------------------------------------------------- */
+
+/*
+ * Tokens a theme may override (on [data-theme=...]):
+ *   --reaction-lane-bg     the lane's ground
+ *   --reaction-bubble-bg   each bubble's fill
+ *   --reaction-glow        the halo around a bubble (default: the sender's colour)
+ *   --reaction-rise        how long a bubble takes to float up
+ */
+/* Colour emoji first: some TV and Linux browsers otherwise pick a monochrome glyph from a text font. */
+.emoji {
+  font-family:
+    "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", "Twemoji Mozilla", "Android Emoji",
+    sans-serif;
+  font-style: normal;
+}
+.reaction-key {
+  transition: transform 120ms ease-out;
+}
+.reaction-key:active {
+  transform: scale(0.9);
+}
+.reaction-pop {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  pointer-events: none;
+  animation: reaction-pop 750ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+@keyframes reaction-pop {
+  from {
+    transform: translate(-50%, 0.4rem) scale(0.9);
+    opacity: 1;
+  }
+  to {
+    transform: translate(-50%, -3.4rem) scale(1.7);
+    opacity: 0;
+  }
+}
+
+.reaction-lane {
+  position: relative;
+  overflow: hidden;
+  contain: strict;
+  border-radius: 1em;
+  background: var(
+    --reaction-lane-bg,
+    linear-gradient(
+      to top,
+      color-mix(in srgb, var(--color-surface) 92%, transparent),
+      color-mix(in srgb, var(--color-surface) 25%, transparent)
+    )
+  );
+}
+.reaction-bubble {
+  /* The sway (up to 0.6em either way) and the pop (x1.12) stay inside the lane. */
+  --size: 3.4em;
+  position: absolute;
+  bottom: 0.7em;
+  left: calc(0.85em + var(--x) * (100% - var(--size) - 1.7em));
+  width: var(--size);
+  height: var(--size);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--reaction-bubble-bg, color-mix(in srgb, var(--color-raised) 88%, transparent));
+  border: 0.16em solid var(--who);
+  box-shadow: 0 0 0.9em var(--reaction-glow, color-mix(in srgb, var(--who) 55%, transparent));
+  font-size: 1em;
+  line-height: 1;
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: reaction-rise var(--reaction-rise, 3.6s) cubic-bezier(0.25, 0.6, 0.35, 1) forwards;
+}
+.reaction-bubble > .glyph {
+  font-size: 2em;
+}
+/* An empty lane says what it's for. */
+.reaction-lane > .hint {
+  position: absolute;
+  inset: auto 0 1em 0;
+  padding-inline: 0.4em;
+  text-align: center;
+  font-size: 0.95em;
+  line-height: 1.2;
+  color: var(--color-muted);
+  transition: opacity 600ms ease;
+}
+.reaction-lane[data-count]:not([data-count="0"]) > .hint {
+  opacity: 0;
+}
+.reaction-bubble > .count {
+  position: absolute;
+  top: -0.35em;
+  right: -0.45em;
+  min-width: 1.7em;
+  padding: 0.1em 0.35em;
+  border-radius: var(--radius-pill);
+  background: var(--color-spotlight);
+  color: var(--color-on-spotlight);
+  font-size: 0.85em;
+  font-weight: 800;
+  text-align: center;
+}
+@keyframes reaction-rise {
+  0% {
+    transform: translate(0, 1.2em) scale(0.4);
+    opacity: 0;
+  }
+  10% {
+    transform: translate(0, 0) scale(1.12);
+    opacity: 1;
+  }
+  18% {
+    transform: translate(0, -2.5em) scale(1);
+  }
+  50% {
+    transform: translate(calc(var(--sway) * -1), -16em) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--sway), -34em) scale(0.85);
+    opacity: 0;
+  }
+}
+[data-theme="christmas"] {
+  --reaction-bubble-bg: color-mix(in srgb, var(--color-ink) 14%, var(--color-surface));
+  --reaction-rise: 4.2s;
+}
+[data-theme="new-year"] {
+  --reaction-glow: color-mix(in srgb, var(--color-accent) 60%, transparent);
+  --reaction-rise: 3.2s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Nothing floats: bubbles stack quietly from the bottom and leave on a timer. */
+  .reaction-lane {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 0.5em;
+    padding-block: 0.7em;
+  }
+  .reaction-bubble {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    flex-shrink: 0;
+    opacity: 1;
+    animation: none !important;
+  }
+  .reaction-pop {
+    opacity: 1;
+    transform: translate(-50%, -2.4rem);
+    animation: none !important;
+  }
+  .reaction-key:active {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+  .marquee-glow span,
+  .bulb-row i,
+  .fairy-bulbs i,
+  .gold-rule span {
+    animation: none !important;
+  }
+}

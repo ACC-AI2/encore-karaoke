@@ -1,0 +1,31 @@
+node_modules/
+.next/
+.next-prod*
+.env*
+!.env.example
+*.log
+# Local server state: the dev server's admin sign-in file (ecosystem.config.cjs)
+/.data/
+# Per-install lighting files: the roles file (from bridge/lights.example.json) and the
+# lights' saved state (bridge/.gitignore says the same)
+/bridge/lights.json
+/bridge/state.json
+/bridge/state.json.*.tmp
+.DS_Store
+
+# next.js (from create-next-app)
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+*.pem
+.pnp
+.pnp.*
+
+# testing
+/coverage
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/

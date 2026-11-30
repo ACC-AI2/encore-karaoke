@@ -1,0 +1,70 @@
+{
+  "name": "encore",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Home karaoke: the TV plays the song and shows the queue, and every phone is the remote.",
+  "license": "MIT",
+  "homepage": "https://github.com/ACC-AI2/encore-karaoke#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACC-AI2/encore-karaoke.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ACC-AI2/encore-karaoke/issues"
+  },
+  "scripts": {
+    "dev": "next dev -p ${ENCORE_PORT:-${PORT:-$(node scripts/encore-settings.cjs ENCORE_PORT)}}",
+    "build": "next build",
+    "start": "next start -p ${ENCORE_PORT:-${PORT:-$(node scripts/encore-settings.cjs ENCORE_PORT)}}",
+    "start:prod": "ENCORE_DIST_DIR=$(readlink .next-prod) NODE_ENV=production next start -p $(node scripts/encore-settings.cjs ENCORE_PROD_PORT) -H $(node scripts/encore-settings.cjs ENCORE_PROD_HOST)",
+    "deploy:local": "bash scripts/deploy-local.sh",
+    "encore:setup": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./worker/register.mjs scripts/setup.ts",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.mts",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "worker": "node --conditions=react-server --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./worker/register.mjs worker/main.ts",
+    "bridge": "node --conditions=react-server --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./worker/register.mjs bridge/main.ts",
+    "admin:password": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./worker/register.mjs scripts/admin-password.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "next": "16.4.6",
+    "qrcode.react": "^4.2.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "yauzl": "3.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.0",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/turbopack": "4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/yauzl": "3.4.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "embedded-postgres": "17.9.0-beta.17",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.4.6",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.10.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,249 @@
+[
+  {
+    "name": "Nok",
+    "unfit": false,
+    "reserved": false,
+    "fold": "nok"
+  },
+  {
+    "name": "\u0e19\u0e49\u0e2d\u0e07\u0e19\u0e01",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Mia \ud83e\uddd1\u200d\ud83c\udfa4",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 Fam",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Ann \ud83c\udff3\ufe0f\u200d\ud83c\udf08",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Ed \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "\u0641\u0627\u0637\u0645\u0647\u200c\u0632\u0647\u0631\u0627",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "\u2764\ufe0f",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "No\u200bk",
+    "unfit": true,
+    "reserved": false,
+    "fold": "nok"
+  },
+  {
+    "name": "Nok\u202e",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "No\u00adk",
+    "unfit": true,
+    "reserved": false,
+    "fold": "nok"
+  },
+  {
+    "name": "\ufeffNok",
+    "unfit": true,
+    "reserved": false,
+    "fold": "nok"
+  },
+  {
+    "name": "Nok\u0090",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "\u3164",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "Nok\u3164",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "\u115f\u1160",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "Nok\u061c",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "Nok\u180e",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "Nok\udb40\udc41",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "\u200d",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "\u200c\u200d\ufe0f",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "\ufe0f",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "\u0301\u0301",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "   ",
+    "unfit": true,
+    "reserved": false,
+    "fold": ""
+  },
+  {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "unfit": true,
+    "reserved": false
+  },
+  {
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Everyone",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone"
+  },
+  {
+    "name": "everyone",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "  EVERYONE  ",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "\u00c9v\u00e9ryone",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone"
+  },
+  {
+    "name": "\u00c9v\u00e9\u0301ryone",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone"
+  },
+  {
+    "name": "Everyone, last song",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone, last song"
+  },
+  {
+    "name": "Every\ufe0fone, last song",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone, last song"
+  },
+  {
+    "name": "Every\u200done",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone"
+  },
+  {
+    "name": "everyone!",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "everyone sings",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "Everyone\ud83c\udf89",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "Nok (midnight)",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "nok ( MIDNIGHT )",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "Nok\u00a0(midnight)",
+    "unfit": false,
+    "reserved": true
+  },
+  {
+    "name": "\uff25\uff56\uff45\uff52\uff59\uff4f\uff4e\uff45",
+    "unfit": false,
+    "reserved": true,
+    "fold": "everyone"
+  },
+  {
+    "name": "Everyoneelse",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Midnight Rider",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Nok midnight",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "Every one",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "everyone1",
+    "unfit": false,
+    "reserved": false
+  },
+  {
+    "name": "everyone\u0430",
+    "unfit": false,
+    "reserved": true
+  }
+]

@@ -1,0 +1,5 @@
+# Local to this computer, never committed: the roles file (copy lights.example.json)
+# and the lights' saved "before the party" state.
+lights.json
+state.json
+state.json.*.tmp

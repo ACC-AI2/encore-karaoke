@@ -1,0 +1,448 @@
+/*
+ * Playback check. Sized in em so it follows its context: TV ems on the start
+ * screen (the launcher), a readable fixed size in the dialog, the admin's
+ * desk size on /admin/playback. Colours come from the theme tokens
+ * (--color-*); the admin page remaps those to its own light palette below.
+ */
+.pc,
+.pc-rows,
+.pc-chip,
+.pc-launcher,
+.pc-dialog {
+  --pc-surface: var(--color-surface);
+  --pc-raised: var(--color-raised);
+  --pc-line: var(--color-line);
+  --pc-ink: var(--color-ink);
+  --pc-muted: var(--color-muted);
+  --pc-accent: var(--color-accent);
+  --pc-on-accent: var(--color-on-accent);
+  --pc-warn: var(--color-danger);
+  --pc-ok: #8fe3a8;
+  --pc-focus: var(--color-focus);
+}
+
+.pc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* -- buttons and links ---------------------------------------------------- */
+.pc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75em;
+  padding: 0 1em;
+  border: 0.0625em solid var(--pc-line);
+  border-radius: 0.6em;
+  background: var(--pc-raised);
+  color: var(--pc-ink);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.pc-btn:hover {
+  filter: brightness(1.15);
+  text-decoration: none;
+}
+/* a.pc-btn: links styled as buttons must beat context link colours (.ad a). */
+.pc-btn-primary,
+a.pc-btn.pc-btn-primary {
+  border-color: transparent;
+  background: var(--pc-accent);
+  color: var(--pc-on-accent);
+}
+a.pc-btn:hover {
+  text-decoration: none;
+}
+.pc-link {
+  color: var(--pc-ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+.pc-link:hover {
+  text-decoration-color: var(--pc-accent);
+}
+.pc :focus-visible,
+.pc-rows :focus-visible,
+.pc-launcher :focus-visible,
+.pc-dialog :focus-visible {
+  outline: 0.19em solid var(--pc-focus);
+  outline-offset: 0.19em;
+}
+
+/* -- status chip ------------------------------------------------------------ */
+/* The mark's shape, not only its colour, tells the three apart. */
+.pc-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.3em 0.8em 0.3em 0.6em;
+  border: 0.0625em solid var(--pc-line);
+  border-radius: 999px;
+  background: var(--pc-surface);
+  color: var(--pc-ink);
+  font-weight: 700;
+  line-height: 1.2;
+  vertical-align: middle;
+}
+.pc-chip-mark {
+  flex: none;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  border: 0.14em solid var(--pc-muted);
+}
+.pc-chip-ok {
+  border-color: var(--pc-ok);
+}
+.pc-chip-ok .pc-chip-mark {
+  border-color: var(--pc-ok);
+  background: var(--pc-ok);
+}
+.pc-chip-warn {
+  border-color: var(--pc-warn);
+}
+.pc-chip-warn .pc-chip-mark {
+  border-radius: 0.1em;
+  border-color: var(--pc-warn);
+  background: var(--pc-warn);
+  transform: rotate(45deg) scale(0.85);
+}
+.pc-chip-neutral {
+  color: var(--pc-muted);
+}
+
+/* -- launcher (TV start screen) -------------------------------------------- */
+.pc-launcher {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7em;
+  font-size: 0.95em;
+}
+.pc-btn-launch {
+  min-height: 2.3em;
+}
+
+/* -- dialog ----------------------------------------------------------------- */
+.pc-dialog {
+  width: min(46rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  /* Tailwind's preflight zeroes every margin; a modal centres with auto. */
+  margin: auto;
+  padding: 0;
+  border: 0.0625em solid var(--pc-line);
+  border-radius: 1em;
+  background: var(--pc-surface);
+  color: var(--pc-ink);
+  /* Independent of the TV stage's em, which is tiny on a small window. */
+  font-size: clamp(15px, 0.45vw + 12px, 18px);
+  line-height: 1.45;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.pc-dialog::backdrop {
+  background: rgb(0 0 0 / 0.65);
+}
+.pc-dialog-inner {
+  padding: 1.25em 1.5em 1.5em;
+}
+.pc-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1em;
+  margin-bottom: 0.75em;
+}
+.pc-dialog-title {
+  margin: 0;
+  font-size: 1.5em;
+  line-height: 1.2;
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pc-dialog[open] {
+    animation: pc-in 160ms ease-out;
+  }
+}
+@keyframes pc-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5em);
+  }
+}
+
+/* -- the check -------------------------------------------------------------- */
+.pc {
+  display: grid;
+  gap: 1.25em;
+  color: var(--pc-ink);
+}
+.pc p {
+  margin: 0;
+  max-width: 68ch;
+}
+.pc-intro {
+  display: grid;
+  gap: 0.6em;
+}
+.pc-now {
+  color: var(--pc-muted);
+}
+.pc-muted {
+  color: var(--pc-muted);
+}
+.pc-steps {
+  display: grid;
+  gap: 1.25em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pc-step;
+}
+/* A real sequence, so it is numbered. */
+.pc-step {
+  position: relative;
+  display: grid;
+  gap: 0.6em;
+  padding-left: 2.6em;
+  counter-increment: pc-step;
+}
+.pc-step::before {
+  content: counter(pc-step);
+  position: absolute;
+  left: 0;
+  top: -0.05em;
+  display: grid;
+  place-items: center;
+  width: 1.8em;
+  height: 1.8em;
+  border-radius: 50%;
+  background: var(--pc-accent);
+  color: var(--pc-on-accent);
+  font-weight: 700;
+}
+.pc-step + .pc-step::after {
+  /* the rail between numbers */
+  content: "";
+  position: absolute;
+  left: 0.9em;
+  top: -1.25em;
+  height: 1.2em;
+  border-left: 0.125em solid var(--pc-line);
+}
+.pc-step-title {
+  margin: 0;
+  font-size: 1.15em;
+  line-height: 1.5;
+  font-weight: 700;
+}
+.pc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.6em 1em;
+}
+.pc-field {
+  display: grid;
+  gap: 0.25em;
+  min-width: 0;
+  flex: 1 1 16em;
+  color: var(--pc-muted);
+  font-size: 0.9em;
+}
+.pc-select {
+  min-height: 3em;
+  min-width: 0;
+  width: 100%;
+  padding: 0 0.6em;
+  border: 0.07em solid var(--pc-line);
+  border-radius: 0.6em;
+  background: var(--pc-raised);
+  color: var(--pc-ink);
+  font: inherit;
+  font-size: 1.1em;
+}
+/* At least 200 by 200 px (YouTube's minimum), 16:9, nothing drawn over it. */
+.pc-player {
+  width: 100%;
+  max-width: 40em;
+  min-width: 200px;
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  border-radius: 0.5em;
+  overflow: hidden;
+  background: #000;
+}
+.pc-live:empty {
+  display: none;
+}
+.pc-result {
+  display: grid;
+  gap: 0.6em;
+}
+.pc-result-head {
+  font-weight: 700;
+}
+.pc-limits {
+  padding-top: 1em;
+  border-top: 0.0625em solid var(--pc-line);
+  color: var(--pc-muted);
+  font-size: 0.92em;
+}
+
+/* -- advice ------------------------------------------------------------------- */
+.pc-advice {
+  display: grid;
+  gap: 0.6em;
+  padding: 1em 1.1em;
+  border-left: 0.25em solid var(--pc-warn);
+  border-radius: 0.4em;
+  background: var(--pc-raised);
+}
+.pc-advice-title {
+  margin: 0;
+  font-size: 1.1em;
+  font-weight: 700;
+}
+.pc-advice-list {
+  display: grid;
+  gap: 0.7em;
+  margin: 0;
+  padding-left: 1.4em;
+  list-style: decimal;
+}
+.pc-advice-list > li::marker {
+  font-weight: 700;
+}
+.pc-advice code {
+  padding: 0 0.25em;
+  border-radius: 0.25em;
+  background: var(--pc-surface);
+  font-size: 0.95em;
+  overflow-wrap: anywhere;
+}
+.pc-browsers {
+  display: grid;
+  gap: 0.4em;
+  margin-top: 0.5em;
+}
+.pc-browser {
+  border: 0.0625em solid var(--pc-line);
+  border-radius: 0.4em;
+  background: var(--pc-surface);
+}
+.pc-browser summary {
+  padding: 0.5em 0.8em;
+  font-weight: 700;
+}
+.pc-browser-body {
+  padding: 0 0.8em 0.7em;
+}
+
+/* -- device checks (admin) -------------------------------------------------- */
+.pc-rows {
+  display: grid;
+  margin: 0;
+}
+.pc-row {
+  display: grid;
+  grid-template-columns: minmax(10em, 14em) 1fr;
+  gap: 0.4em 1em;
+  padding: 0.8em 0;
+  border-top: 0.0625em solid var(--pc-line);
+}
+.pc-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.pc-row dt {
+  font-weight: 700;
+}
+.pc-row dd {
+  display: grid;
+  gap: 0.3em;
+  margin: 0;
+}
+.pc-row-body {
+  display: grid;
+  gap: 0.4em;
+}
+.pc-row-body p {
+  margin: 0;
+  max-width: 68ch;
+}
+.pc-verdict {
+  justify-self: start;
+  font-weight: 700;
+}
+.pc-verdict::before {
+  display: inline-block;
+  width: 1.2em;
+}
+.pc-verdict-ok {
+  color: var(--pc-ok);
+}
+.pc-verdict-ok::before {
+  content: "✓";
+}
+.pc-verdict-bad {
+  color: var(--pc-warn);
+}
+.pc-verdict-bad::before {
+  content: "!";
+}
+.pc-verdict-unknown {
+  color: var(--pc-muted);
+}
+.pc-verdict-unknown::before {
+  content: "?";
+}
+@media (max-width: 40em) {
+  .pc-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -- admin context ------------------------------------------------------------ */
+.pc-admin {
+  --color-surface: var(--ad-panel);
+  --color-raised: var(--ad-sunk);
+  --color-line: var(--ad-line);
+  --color-ink: var(--ad-ink);
+  --color-muted: var(--ad-muted);
+  --color-accent: var(--ad-focus);
+  --color-on-accent: #ffffff;
+  --color-danger: var(--ad-bad);
+  --color-focus: var(--ad-focus);
+}
+.pc-admin .pc,
+.pc-admin .pc-rows {
+  --pc-ok: var(--ad-ok);
+  font-size: 14px;
+}
+.pc-admin .pc-btn {
+  min-height: 2.4em;
+}
+.pc-admin-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 16px;
+  align-items: start;
+}
+.pc-admin-panel {
+  padding: 16px;
+}
+@media (max-width: 960px) {
+  .pc-admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
