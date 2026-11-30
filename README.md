@@ -84,7 +84,10 @@ Home karaoke for the TV, with every phone as the remote. The TV plays the song a
    It asks for your Supabase values, sets up the database, loads the song catalogue, sets an admin password, builds the app and tells you which address to open. (The script is named `encore:setup` because pnpm has a built-in command called `setup`.)
 
 3. Start the app with `pnpm start`, and the background worker with `pnpm worker` in a second terminal. To keep both running after you log out, use PM2 ([docs/SETUP.md](docs/SETUP.md), "Keeping it running").
-4. On the TV computer, open the address it gave you in Chrome, for example `http://192.168.1.50.nip.io:4001/tv`, and press **Start a party on this screen**.
+4. On the TV computer, open the address it gave you in Chrome, for example `http://192.168.1.50.nip.io:4001/tv`, and press **Start a party on this screen**. 
+
+**HINT: Use chromecast to CAST the songplayer tab.**
+
 5. Scan the QR code on the TV with a phone, type a name, and add a song.
 
 The full guide, including doing each step by hand: [docs/SETUP.md](docs/SETUP.md).
@@ -113,7 +116,7 @@ The full guide, including doing each step by hand: [docs/SETUP.md](docs/SETUP.md
 - **Some channels block embedding.** Their videos can't play in Encore (or any other embedded player). The bundled catalogue only holds videos that played at export time, but availability changes; the TV skips a song that fails and offers other versions.
 - **It needs the internet.** YouTube videos stream from YouTube, and the database is Supabase's. Your own files play from your computer, but the party still needs Supabase.
 - **Adverts:** the TV's player is YouTube's own. It skips adverts only if that browser is signed in to YouTube Premium, and Encore can't control that.
-- **Not yet tried on real devices.** Encore is tested in desktop browsers with automated tests that run the TV, the host and guests together, but it has not yet been tried on a real TV computer, real phones, a cast tab, real karaoke disc files, real speakers, a real New Year's midnight or real Home Assistant lights. Try it before your party.
+
 - **Without a YouTube API key**, the catalogue doesn't grow by itself and songs that stop playing aren't re-checked; you can still paste links and add your own files.
 - Not built: household members with sign-in, favourites, personal playlists, fair rotation, duets.
 
