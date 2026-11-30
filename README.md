@@ -112,7 +112,8 @@ The full guide, including doing each step by hand: [docs/SETUP.md](docs/SETUP.md
 
 ## Limits, honestly
 
-- **The TV must open Encore by name, not by IP address.** YouTube refuses most karaoke videos in a page opened at a bare address like `192.168.1.50`; a name such as `192.168.1.50.nip.io` that points to the same computer works. The setup suggests one; [docs/SETUP.md](docs/SETUP.md), "Choosing the address", has the options.
+- **The TV must open Encore by name, not by IP address.** YouTube refuses most karaoke videos in a page opened at a bare address like `192.168.1.50`; a name such as `192.168.1.50.nip.io` that points to the same computer works. The setup suggests one; [docs/SETUP.md](docs/SETUP.md), "Choosing the address", has the options. **HINT: You can use tailscale to give it an address that works**
+
 - **Some channels block embedding.** Their videos can't play in Encore (or any other embedded player). The bundled catalogue only holds videos that played at export time, but availability changes; the TV skips a song that fails and offers other versions.
 - **It needs the internet.** YouTube videos stream from YouTube, and the database is Supabase's. Your own files play from your computer, but the party still needs Supabase.
 - **Adverts:** the TV's player is YouTube's own. It skips adverts only if that browser is signed in to YouTube Premium, and Encore can't control that.
